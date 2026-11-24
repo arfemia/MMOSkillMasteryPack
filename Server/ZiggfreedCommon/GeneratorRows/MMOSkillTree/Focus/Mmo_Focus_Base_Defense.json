@@ -7,8 +7,8 @@
     "Mmo_Focus_Bulwark_Path_Guard.json), so PathGuard is 0 and no guard grant is written.",
     "",
     "LineBound, LinePlain, GuardPlain and GuardPair say which grant list the step generator writes for this kind",
-    "(Grants) and which it leaves out ($Comment, which the game ignores): the line is unbound Health and the guard",
-    "face writes none. Leave them as they are; the step generator's own comment says why."
+    "(Grants) and which it leaves out (empty, so the step is written without that list): the line is unbound Health",
+    "and the guard face writes none. Leave them as they are; the step generator's own comment says why."
   ],
   "Parent": "Mmo_Focus_Base",
   "Values": {
@@ -23,9 +23,9 @@
     "PathLineDesc": "mmoskilltree.mastery.focus.step.path_line.defense.desc",
     "PathGuardDesc": "mmoskilltree.mastery.focus.step.path_guard.defense.desc",
     "HonedDesc": "mmoskilltree.mastery.focus.step.honed.defense.desc",
-    "LineBound": "$Comment",
+    "LineBound": "",
     "LinePlain": "Grants",
-    "GuardPlain": "$Comment",
-    "GuardPair": "$Comment"
+    "GuardPlain": "",
+    "GuardPair": ""
   }
 }

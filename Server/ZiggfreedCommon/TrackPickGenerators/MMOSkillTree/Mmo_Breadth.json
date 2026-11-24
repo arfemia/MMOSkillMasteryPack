@@ -17,7 +17,7 @@
     "a tool for one craft and to a station for another. The template writes each shape of grant under a key the",
     "rows fill: the Stat while one of the skill's own tools is in hand ({WhileTool}), while working at the row's two",
     "stations ({WhileStation}), or always ({Always}). Each row turns exactly one of them into Grants and leaves the",
-    "rest $Comment (Mmo_Breadth_Base), which the game skips.",
+    "rest empty (Mmo_Breadth_Base), and a key that fills to nothing is left out of the step with its list.",
     "",
     "The words are one family key: mastery.breadth.name reads <Skill> Mastery <Step>, and mastery.breadth.<Lang>.desc",
     "says what the craft's steps do and when. A pack adds a craft with one row file (its Skill, Lang, Icon, Stat,",

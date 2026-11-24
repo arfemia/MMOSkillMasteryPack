@@ -1,9 +1,9 @@
 {
-  "$Comment": "Eternal: hold 50 Eternal ranks across every Focus and craft. The top rung of the mastery_eternal_ranks ladder; Mastery_Eternal_I.json explains how the ranks are counted and when it is earned. Its title, The Eternal, lands the moment it is earned; its Claim, which waits in the book until collected, unlocks the Eternal flair (the Flair reward, flair id mastery_eternal, named by flair.mastery_eternal.name). It pays no Mastery Point. To move the threshold, change the While's Min and the @num in Text.TextArgs together.",
+  "$Comment": "Eternal: hold 50 Eternal ranks across every Focus and craft. The top rung of the mastery_eternal_ranks ladder; Mastery_Eternal_I.json explains how the ranks are counted and when it is earned. Its title, The Eternal, lands the moment it is earned; its Claim, which waits in the book until collected, unlocks the Eternal flair (the Flair reward, flair id mastery_eternal, named by flair.mastery_eternal.name). It pays no Mastery Point. To move the threshold, change the criterion's Amount: the description reads it (@amount).",
   "Text": {
     "TitleKey": "achievement.mastery_eternal_iii.title",
     "FlavorKey": "achievement.mastery_eternal.desc",
-    "TextArgs": { "Flavor": [ "@num:50" ] }
+    "TextArgs": { "Flavor": [ "@amount" ] }
   },
   "Listing": {
     "Category": "mastery",
@@ -17,12 +17,9 @@
   },
   "Criteria": {
     "eternal-ranks": {
-      "Kind": "REACH_LEVEL",
-      "Target": "ANY",
-      "Amount": 1,
-      "While": {
-        "Factors": [ { "Factor": "ziggfreedcommon:track_picks_taken", "Param": "Mmo_*_Eternal", "Min": 50 } ]
-      },
+      "Kind": "TRACK_PICKS",
+      "Target": "Mmo_*_Eternal",
+      "Amount": 50,
       "TextKey": "objective.mastery_eternal.ranks"
     }
   },

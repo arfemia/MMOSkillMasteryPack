@@ -1,9 +1,9 @@
 {
-  "$Comment": "Beyond the Last Step: hold 10 Eternal ranks, counted across every Focus and craft (ziggfreedcommon:track_picks_taken over Mmo_*_Eternal, the ranks owned on every track). The first rung of the mastery_eternal_ranks ladder (with _II at 25 and _III at 50). Its title, The Undaunted, lands the moment it is earned (Rewards.Auto, the one reward that never waits); it pays no Mastery Point. How it is counted: the one criterion is a standing reading (REACH_LEVEL ANY, the best skill's level, which every player meets at 1) that counts only While the player holds the ranks, so it is earned the next time the game reads the player's standing: a level gained, a login, or opening the achievements book. To move the threshold, change the While's Min and the @num in Text.TextArgs together.",
+  "$Comment": "Beyond the Last Step: hold 10 Eternal ranks, counted across every Focus and craft. The first rung of the mastery_eternal_ranks ladder (with _II at 25 and _III at 50). Its title, The Undaunted, lands the moment it is earned (Rewards.Auto, the one reward that never waits); it pays no Mastery Point. How it is counted: the one criterion is a TRACK_PICKS step over Mmo_*_Eternal (* matching any run of characters), the Eternal ranks owned on every track, the same count the ziggfreedcommon:track_picks_taken requirement reads. CommonLib states that count again whenever the player's picks change and at every login, so the title lands the moment the tenth rank is bought, and a respec, which keeps every Eternal rank anyway, never takes it back. To move the threshold, change the criterion's Amount: the description reads it (@amount).",
   "Text": {
     "TitleKey": "achievement.mastery_eternal_i.title",
     "FlavorKey": "achievement.mastery_eternal.desc",
-    "TextArgs": { "Flavor": [ "@num:10" ] }
+    "TextArgs": { "Flavor": [ "@amount" ] }
   },
   "Listing": {
     "Category": "mastery",
@@ -17,12 +17,9 @@
   },
   "Criteria": {
     "eternal-ranks": {
-      "Kind": "REACH_LEVEL",
-      "Target": "ANY",
-      "Amount": 1,
-      "While": {
-        "Factors": [ { "Factor": "ziggfreedcommon:track_picks_taken", "Param": "Mmo_*_Eternal", "Min": 10 } ]
-      },
+      "Kind": "TRACK_PICKS",
+      "Target": "Mmo_*_Eternal",
+      "Amount": 10,
       "TextKey": "objective.mastery_eternal.ranks"
     }
   },
