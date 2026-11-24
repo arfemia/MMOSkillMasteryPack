@@ -35,7 +35,7 @@ come with MMO Skill Tree itself from 2.0.0.
 
 ## Installation
 
-Drop `MMOSkillMasteryPack-2.2.0.zip` (or this whole folder) into the same `mods/`
+Drop `MMOSkillMasteryPack-3.0.0.zip` (or this whole folder) into the same `mods/`
 directory as the MMO Skill Tree plugin. Restart the server. Look for these
 log lines:
 
