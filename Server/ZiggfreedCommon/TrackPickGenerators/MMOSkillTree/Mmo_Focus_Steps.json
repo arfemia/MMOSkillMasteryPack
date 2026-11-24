@@ -25,8 +25,8 @@
     "",
     "A pack adds a Focus with one row file in the set (its Focus, Key, Home, Icon and Parent kind row), its three",
     "lang lines and its signature. An owner retunes a Focus's amounts on its row (generator-rows.json) and any one",
-    "step by its own id (track-picks.json); a tier's price for every step changes in the tier skeleton's pack file",
-    "(an owner entry on a skeleton does not reach the steps written over it). A hand-written TrackPicks file of a",
+    "step by its own id (track-picks.json); a tier's price for every step changes with one entry of the tier",
+    "skeleton's id (track-picks.json, which reaches every step written over it). A hand-written TrackPicks file of a",
     "generated id replaces that step. The step ids are saved in every buyer's record and named by the converter",
     "of older saves: never change IdPattern or a step's Step."
   ],
