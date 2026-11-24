@@ -1,0 +1,17 @@
+{
+  "$Comment": "The Mastery respec, listed among the Mastery Trainer's services at either standing (Where), free (no Cost). It clears every pick of the Mastery kind (ResetsAs Mastery) on every track: every Focus step and every craft mastery step, and a sworn Focus whose steps are cleared is released at no fee. Each skill tree's own Mastery row (the talent capstones a prestige keeps) shares that kind, and a respec can name only what it keeps, not what it clears, so this respec clears those capstones too and gives their talent points back whole. For each take it clears it gives back the price that take has today: every Mastery Point and every material whole, and 80 percent of the Essence of Life (Refund.Currencies Life_Essence 0.8, so a fifth is kept); a currency Refund does not name comes back whole. It keeps every Eternal rank (Keep Mmo_*_Eternal, * matching any run of characters) and, as every respec does, what was only ever taught: the second oath's key, Mmo_Focus_Slot_II. It is refused in a fight or an encounter, and the whole respec is one undo while the trainer's page stays open. Run it for someone with /zigtrack respec --kind=Mmo_Mastery. Retune the share, add a fee (a Cost, the one price shape) or move it to other trainers by this id in mods/ziggfreedcommon/track-pick-respecs.json.",
+  "Text": {
+    "TitleKey": "mmoskilltree.mastery.respec.name",
+    "FlavorKey": "mmoskilltree.mastery.respec.desc"
+  },
+  "Icon": "Ingredient_Life_Essence",
+  "Order": 100,
+  "ResetsAs": "Mastery",
+  "Keep": [ "Mmo_*_Eternal" ],
+  "Refund": {
+    "Currencies": { "Life_Essence": 0.8 }
+  },
+  "Where": {
+    "Placements": [ "Mmo_Mastery_Trainer_Hall", "Mmo_Mastery_Trainer_Temple" ]
+  }
+}

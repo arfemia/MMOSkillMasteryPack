@@ -1,0 +1,14 @@
+{
+  "$Comment": "Mining's craft mastery, one row of the Mmo_Breadth set: the breadth generator (TrackPickGenerators/MMOSkillTree/Mmo_Breadth.json) writes its three Mastery steps from it, Mmo_Breadth_Mining_I to _III on the Mining track, and the Eternal generator (Mmo_Eternal_Breadth.json) its Eternal rank. Each step adds to GatherYield (the chance of a bonus find from a broken block) the One, Two and Three of Mmo_Breadth_Base (1, 2, 2), counting only while one of Mining's own tools is in hand (WhileTool), and costs 1, 2 and 3 of Material besides its tier's price. Skill is the track and skill id, Lang its lower-case name in the lang keys (skill.<Lang>, mastery.breadth.<Lang>.desc), Icon its picture. Its step and rank ids are saved in every buyer's record: never change Skill on a live server. Retune a value, or switch the craft off with Enabled false, by this file's id in mods/ziggfreedcommon/generator-rows.json.",
+  "Parent": "Mmo_Breadth_Base",
+  "Set": "Mmo_Breadth",
+  "Order": 10,
+  "Values": {
+    "Skill": "Mining",
+    "Lang": "mining",
+    "Icon": "Tool_Pickaxe_Iron",
+    "Stat": "GatherYield",
+    "Material": "Ingredient_Crystal_Blue",
+    "WhileTool": "Grants"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$Comment": "Every Focus's Eternal rank, from the same Focus rows the step generator walks (GeneratorRows/MMOSkillTree/Focus, set Focus), so a Focus another pack adds with one row gets its rank too. Each is Mmo_Focus_<Focus>_Eternal on the Focus's home track (Home), under Mmo_Mastery_Eternal (no stat, no power, Essence of Life only, each rank dearer than the last, without end), and opens once the Focus is finished, its Honed_II owned (Prerequisites). It is never sworn: it names no Stance, so it is a rank whether or not the Focus is held. Its name reads Eternal <Focus> (mastery.eternal.name over the Focus's own NameKey) and its description is mastery.eternal.desc. The rank ids are saved in every buyer's record: never change IdPattern. A hand-written TrackPicks file of a generated id replaces that one rank; mods/ziggfreedcommon/track-picks.json retunes or switches off one by its id.",
+  "Base": "Mmo_Mastery_Eternal",
+  "IdPattern": "Mmo_Focus_{Focus}_Eternal",
+  "ForEach": [
+    { "Source": "ziggfreedcommon:rows", "Filter": { "Set": "Focus" } }
+  ],
+  "Child": {
+    "Track": "{Home}",
+    "Order": 60,
+    "Prerequisites": [ "Mmo_Focus_{Focus}_Honed_II" ],
+    "Text": {
+      "TitleKey": "mmoskilltree.mastery.eternal.name",
+      "FlavorKey": "mmoskilltree.mastery.eternal.desc",
+      "TextArgs": {
+        "Title": [ "@key:{NameKey}" ]
+      }
+    }
+  }
+}

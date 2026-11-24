@@ -1,0 +1,20 @@
+{
+  "$Comment": "Every craft mastery's Eternal rank, from the same Mmo_Breadth rows the breadth generator walks (GeneratorRows/MMOSkillTree/Breadth), so a craft another pack adds with one row gets its rank too. Each is Mmo_Breadth_<Skill>_Eternal on the craft's own track, under Mmo_Mastery_Eternal (no stat, no power, Essence of Life only, each rank dearer than the last, without end), and opens once the craft's last Mastery step is owned (Prerequisites). Its name reads Eternal <Skill> (mastery.eternal.name) and its description is mastery.eternal.desc. The rank ids are saved in every buyer's record: never change IdPattern. A hand-written TrackPicks file of a generated id replaces that one rank; mods/ziggfreedcommon/track-picks.json retunes or switches off one by its id.",
+  "Base": "Mmo_Mastery_Eternal",
+  "IdPattern": "Mmo_Breadth_{Skill}_Eternal",
+  "ForEach": [
+    { "Source": "ziggfreedcommon:rows", "Filter": { "Set": "Mmo_Breadth" } }
+  ],
+  "Child": {
+    "Track": "{Skill}",
+    "Order": 909,
+    "Prerequisites": [ "Mmo_Breadth_{Skill}_III" ],
+    "Text": {
+      "TitleKey": "mmoskilltree.mastery.eternal.name",
+      "FlavorKey": "mmoskilltree.mastery.eternal.desc",
+      "TextArgs": {
+        "Title": [ "@key:mmoskilltree.skill.{Lang}" ]
+      }
+    }
+  }
+}

@@ -444,3 +444,40 @@ dialogue.mmo_mastery_trainer.tithe_credit.text = You sent me a tithe for a long 
 dialogue.mmo_mastery_trainer.tithe_credit.opt.collect = What does it count for?
 dialogue.mmo_mastery_trainer.first_words.text = So the guide sent you over after all.\nA skill does not stop where its levels do. What comes after is what I teach: a Focus, one weapon or one element taken all the way, and sworn.
 dialogue.mmo_mastery_trainer.first_words.opt.hail = The guide spoke of you.
+
+# Craft masteries, Eternal ranks and the Mastery respec
+mastery.breadth.name = {0} Mastery {1}
+mastery.breadth.mining.desc = Counts while you hold a pickaxe: a better chance of a bonus find from every block you break. Yours for good once bought, with or without an oath, and never part of a fight.
+mastery.breadth.woodcutting.desc = Counts while you hold a hatchet: every block breaks a little faster. Yours for good once bought, with or without an oath, and never part of a fight.
+mastery.breadth.harvesting.desc = A better chance of a bonus find from everything you harvest by hand. Yours for good once bought, with or without an oath, and never part of a fight.
+mastery.breadth.enchanting.desc = Counts while you work at a Disenchanting Table: a better chance at what it finds. Yours for good once bought, with or without an oath, and never part of a fight.
+mastery.breadth.shadowstep.name = Shadowstep Mastery
+mastery.breadth.shadowstep.desc = Your Shadowstep carries you farther and costs less Energy. Yours for good once bought, whatever oath you hold.
+mastery.eternal.name = Eternal {0}
+mastery.eternal.desc = A rank to show how far you have come. It adds no stat and makes you no stronger. Buy it as often as you like, each rank a little dearer than the last. Your Eternal ranks across every Focus and craft count toward the Eternal titles, and a Mastery respec never takes them.
+mastery.respec.name = Mastery Respec
+mastery.respec.desc = Start your Mastery over. Every Focus step and craft step you bought is cleared, and your oaths are freed. What they cost comes back: all of the points and materials, and most of the essence. Your Eternal ranks and your second oath stay. The Mastery talents at the top of each skill's tree are cleared too, and their talent points come back to spend again.
+achievement.mastery_eternal_i.title = Beyond the Last Step
+achievement.mastery_eternal_ii.title = Ever Climbing
+achievement.mastery_eternal_iii.title = Eternal
+achievement.mastery_eternal.desc = Hold {0} Eternal ranks across your Focuses and crafts.
+objective.mastery_eternal.ranks = Buy Eternal ranks from the Mastery Trainer
+title.mmo_mastery_eternal_i.name = Undaunted
+title.mmo_mastery_eternal_i.flavor = Earned Beyond the Last Step.
+title.mmo_mastery_eternal_i.display = {0} the Undaunted
+title.mmo_mastery_eternal_ii.name = Unending
+title.mmo_mastery_eternal_ii.flavor = Earned Ever Climbing.
+title.mmo_mastery_eternal_ii.display = {0} the Unending
+title.mmo_mastery_eternal_iii.name = Eternal
+title.mmo_mastery_eternal_iii.flavor = Earned Eternal.
+title.mmo_mastery_eternal_iii.display = {0} the Eternal
+title.mmo_mastery_founders_eternal.name = Eternal Founder
+title.mmo_mastery_founders_eternal.flavor = Bought Eternal ranks in the first days of Mastery.
+title.mmo_mastery_founders_eternal.display = {0}, Eternal Founder
+flair.mastery_eternal.name = Eternal Mark
+dialogue.mmo_mastery_trainer.about_focus.opt.crafts = Do you teach anything besides a Focus?
+dialogue.mmo_mastery_trainer.about_focus.opt.eternal = What comes after the last step?
+dialogue.mmo_mastery_trainer.about_focus.opt.respec = Can I start over?
+dialogue.mmo_mastery_trainer.about_crafts.text = I teach crafts as well, four of them: Mining and Woodcutting, then Harvesting and Enchanting. Those who fight with daggers can learn a longer Shadowstep from me too.\nEach step adds a little to what you gather or make. It needs no oath and works the whole time, though never in a fight.\nBuy its steps from me, the same way as a Focus.
+dialogue.mmo_mastery_trainer.about_eternal.text = Finish a Focus or a craft and I will sell you its Eternal ranks.\nAn Eternal rank adds no strength at all. It costs <item is="Ingredient_Life_Essence"/> and nothing else, a little more each time, and it shows how far you have gone.\nHold enough of them across everything you have finished and you earn a title. Look in your achievements to see how close you are.
+dialogue.mmo_mastery_trainer.about_respec.text = You can. A Mastery respec is among my services.\nIt clears every Focus step and craft step you bought and frees your oaths. Every point and every material comes back, and most of the <item is="Ingredient_Life_Essence"/>.\nYour Eternal ranks stay, and so does a second oath once you have earned it. The Mastery talents at the top of each skill's tree are cleared as well, and their points come back to spend again.

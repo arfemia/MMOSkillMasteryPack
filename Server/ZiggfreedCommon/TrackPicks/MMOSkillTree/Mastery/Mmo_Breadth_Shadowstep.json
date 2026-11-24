@@ -1,0 +1,15 @@
+{
+  "$Comment": "Shadowstep Mastery, the one craft mastery that is a single step: bought on the Daggers track at Daggers 30 for tier I's price (Parent Mmo_Mastery_Tier_I, under Mmo_Mastery: ResetsAs Mastery, the Mastery Trainer's Where) and one Essence of the Void. It grants no stat. What it does is its ability mod, Server/MMOSkillTree/AbilityMods/Mastery/Mmo_Breadth_Shadowstep.json, opened by this pick: Shadowstep goes farther and costs less Energy. It is always on once bought, never sworn (no Stance), so it works whatever Focus you hold, and the Mastery respec clears it like any craft step. It has no Eternal rank. The id is saved in every buyer's record and named by the converter of older saves (the 1.x Shadowstep track's distance and cost nodes carry onto it): never rename it. Retune or switch it off by its id in mods/ziggfreedcommon/track-picks.json.",
+  "Parent": "Mmo_Mastery_Tier_I",
+  "Track": "Daggers",
+  "Text": {
+    "TitleKey": "mmoskilltree.mastery.breadth.shadowstep.name",
+    "FlavorKey": "mmoskilltree.mastery.breadth.shadowstep.desc"
+  },
+  "Icon": "Weapon_Kunai",
+  "Order": 904,
+  "At": 30,
+  "Cost": {
+    "Price": { "Items": [ { "Item": "Ingredient_Void_Essence", "Count": 1 } ] }
+  }
+}
