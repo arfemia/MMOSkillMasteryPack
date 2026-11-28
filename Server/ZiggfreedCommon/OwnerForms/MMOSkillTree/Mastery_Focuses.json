@@ -1,0 +1,34 @@
+{
+  "$Comment": "The Mastery Pack's Focuses screen on the owner menu (/zigadmin, MMO Skill Tree's section): one row per Focus row (GeneratorRows/MMOSkillTree/Focus) and the four rows they inherit from (Mmo_Focus_Base, every Focus's switch and every weapon and element Focus's amounts, since Mmo_Focus_Base_Defense writes the Bulwark's own; Mmo_Focus_Base_Weapon, _Element and _Defense, every Focus of that kind), each opening its switch and the five step amounts (Vow, Path of Strength, Path of Guarding, Honed I, Honed II) beside the value it has without your file, which for a Focus row is what it inherits. Every setting is saved straight into mods/ziggfreedcommon/generator-rows.json under that row's id, CommonLib's own binding of that file (the Generator Rows screen edits the same file whole), and the steps are written again from the rows at once. Ids lists the rows by name (Mmo_Focus_*). Every word is a key of mmoskilltree.lang. Shipped only in the Mastery Pack and gated on it and on MMO Skill Tree. Retune this screen (its place on the menu, a bound) in mods/ziggfreedcommon/owner-forms.json under the id Mastery_Focuses.",
+  "Title": "mmoskilltree.mastery.form.focuses.title",
+  "Description": "mmoskilltree.mastery.form.focuses.desc",
+  "Icon": "Ingredient_Crystal_Purple",
+  "Section": "mmoskilltree",
+  "Order": 71,
+  "File": "ziggfreedcommon/generator-rows.json",
+  "Requires": {
+    "Factors": [
+      { "Factor": "hytale:mod_installed", "Param": "Ziggfreed:MMOSkillMasteryPack", "Min": 1 },
+      { "Factor": "hytale:mod_installed", "Param": "Ziggfreed:MMOSkillTree", "Min": 1 }
+    ]
+  },
+  "Entries": { "Ids": [ "Mmo_Focus_*" ] },
+  "Sections": [
+    {
+      "Fields": [
+        { "Path": "Enabled", "Kind": "Switch", "Label": "mmoskilltree.mastery.form.focuses.enabled", "Hint": "mmoskilltree.mastery.form.focuses.enabled.hint" }
+      ]
+    },
+    {
+      "Heading": "mmoskilltree.mastery.form.focuses.heading.steps",
+      "Note": "mmoskilltree.mastery.form.focuses.steps.note",
+      "Fields": [
+        { "Path": "Values.Vow", "Kind": "Number", "Label": "mmoskilltree.mastery.form.focuses.vow", "Hint": "mmoskilltree.mastery.form.focuses.vow.hint", "Min": 0, "Max": 40 },
+        { "Path": "Values.PathLine", "Kind": "Number", "Label": "mmoskilltree.mastery.form.focuses.pathline", "Hint": "mmoskilltree.mastery.form.focuses.pathline.hint", "Min": 0, "Max": 40 },
+        { "Path": "Values.PathGuard", "Kind": "Number", "Label": "mmoskilltree.mastery.form.focuses.pathguard", "Hint": "mmoskilltree.mastery.form.focuses.pathguard.hint", "Min": 0, "Max": 40 },
+        { "Path": "Values.HonedOne", "Kind": "Number", "Label": "mmoskilltree.mastery.form.focuses.honedone", "Hint": "mmoskilltree.mastery.form.focuses.honedone.hint", "Min": 0, "Max": 40 },
+        { "Path": "Values.HonedTwo", "Kind": "Number", "Label": "mmoskilltree.mastery.form.focuses.honedtwo", "Hint": "mmoskilltree.mastery.form.focuses.honedtwo.hint", "Min": 0, "Max": 40 }
+      ]
+    }
+  ]
+}
