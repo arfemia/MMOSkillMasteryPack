@@ -1,8 +1,0 @@
-{
-  "$Comment": "Eternal Founder: a one-time mark for a veteran whose 1.x Mastery save held Eternal buys, handed once as a Claim when those buys carry over (the MMO's claim mastery_legacy:founders_eternal; this id is the FoundersTitle the MMO's bank settings name). Nobody can buy or earn it any other way. Its words are the keys title.mmo_mastery_founders_eternal.name, .flavor and .display (whose {0} is the player's name).",
-  "Order": 345,
-  "Text": {
-    "TitleKey": "title.mmo_mastery_founders_eternal.name",
-    "FlavorKey": "title.mmo_mastery_founders_eternal.flavor"
-  }
-}
