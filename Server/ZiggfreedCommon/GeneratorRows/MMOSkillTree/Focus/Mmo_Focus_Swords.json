@@ -3,5 +3,5 @@
   "Parent": "Mmo_Focus_Base_Weapon",
   "Set": "Focus",
   "Order": 80,
-  "Values": { "Focus": "Swords", "Key": "swords", "Home": "Swords", "Icon": "Weapon_Sword_Crude" }
+  "Values": { "Focus": "Swords", "Key": "swords", "Home": "Swords", "Icon": "Weapon_Sword_Crude", "Worth": 5 }
 }

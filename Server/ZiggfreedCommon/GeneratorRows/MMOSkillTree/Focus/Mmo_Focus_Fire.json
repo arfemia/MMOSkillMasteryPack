@@ -3,5 +3,5 @@
   "Parent": "Mmo_Focus_Base_Element",
   "Set": "Focus",
   "Order": 110,
-  "Values": { "Focus": "Fire", "Key": "fire", "Home": "Fire", "Icon": "Ingredient_Fire_Essence" }
+  "Values": { "Focus": "Fire", "Key": "fire", "Home": "Fire", "Icon": "Ingredient_Fire_Essence", "Worth": 5 }
 }

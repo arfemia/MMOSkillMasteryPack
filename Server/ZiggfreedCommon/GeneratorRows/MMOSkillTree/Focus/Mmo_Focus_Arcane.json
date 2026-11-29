@@ -3,5 +3,5 @@
   "Parent": "Mmo_Focus_Base_Element",
   "Set": "Focus",
   "Order": 150,
-  "Values": { "Focus": "Arcane", "Key": "arcane", "Home": "Arcane", "Icon": "Ingredient_Crystal_Purple" }
+  "Values": { "Focus": "Arcane", "Key": "arcane", "Home": "Arcane", "Icon": "Ingredient_Crystal_Purple", "Worth": 5 }
 }

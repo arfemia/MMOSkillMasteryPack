@@ -3,5 +3,5 @@
   "Parent": "Mmo_Focus_Base_Weapon",
   "Set": "Focus",
   "Order": 20,
-  "Values": { "Focus": "Artillery", "Key": "artillery", "Home": "Artillery", "Line": "DamageBonus_Projectile", "Icon": "Weapon_Bomb" }
+  "Values": { "Focus": "Artillery", "Key": "artillery", "Home": "Artillery", "Line": "DamageBonus_Projectile", "Icon": "Weapon_Bomb", "Worth": 5 }
 }

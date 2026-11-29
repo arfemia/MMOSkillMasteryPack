@@ -3,5 +3,5 @@
   "Parent": "Mmo_Focus_Base_Element",
   "Set": "Focus",
   "Order": 170,
-  "Values": { "Focus": "Poison", "Key": "poison", "Home": "Earth", "Icon": "Ingredient_Sac_Venom" }
+  "Values": { "Focus": "Poison", "Key": "poison", "Home": "Earth", "Icon": "Ingredient_Sac_Venom", "Worth": 5 }
 }

@@ -3,5 +3,5 @@
   "Parent": "Mmo_Focus_Base_Defense",
   "Set": "Focus",
   "Order": 200,
-  "Values": { "Focus": "Bulwark", "Key": "bulwark", "Home": "Defense", "Icon": "Weapon_Shield_Iron" }
+  "Values": { "Focus": "Bulwark", "Key": "bulwark", "Home": "Defense", "Icon": "Weapon_Shield_Iron", "Worth": 5 }
 }

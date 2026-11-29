@@ -3,5 +3,5 @@
   "Parent": "Mmo_Focus_Base_Weapon",
   "Set": "Focus",
   "Order": 70,
-  "Values": { "Focus": "Staves", "Key": "staves", "Home": "Staves", "Icon": "Weapon_Staff_Wizard" }
+  "Values": { "Focus": "Staves", "Key": "staves", "Home": "Staves", "Icon": "Weapon_Staff_Wizard", "Worth": 5 }
 }

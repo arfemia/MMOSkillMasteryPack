@@ -3,5 +3,5 @@
   "Parent": "Mmo_Focus_Base_Weapon",
   "Set": "Focus",
   "Order": 90,
-  "Values": { "Focus": "Unarmed", "Key": "unarmed", "Home": "Unarmed", "Icon": "Armor_Iron_Hands" }
+  "Values": { "Focus": "Unarmed", "Key": "unarmed", "Home": "Unarmed", "Icon": "Armor_Iron_Hands", "Worth": 5 }
 }
