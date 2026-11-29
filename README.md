@@ -29,15 +29,6 @@ Life Essence, and the Mastery Point ladder come with MMO Skill Tree itself from 
 
 ## Installation
 
-Drop `MMOSkillMasteryPack-3.0.0.zip` (or this whole folder) into the same `mods/`
-directory as the MMO Skill Tree plugin. Restart the server. Look for these
-log lines:
-
-```
-[AssetPacks] Mastery asset layer applied (17 entries) - 15 masteries effective
-[AssetPacks] Mastery generator layer applied (3 generators) - 28 masteries effective
-[AssetPacks] Shared-schema achievement layer applied (N achievements) - N achievements effective
-```
 Drop the pack's zip into the same `mods/` directory as the MMO Skill Tree plugin and
 restart the server. The log names it in `Loaded pack: Ziggfreed:MMOSkillMasteryPack`.
 

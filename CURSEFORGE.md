@@ -1,7 +1,6 @@
 # MMO Skill Mastery Pack
 
 Adds the Mastery Trainer to [MMO Skill Tree](https://www.curseforge.com/hytale/mods/mmo-skill-tree): nineteen Focuses to master once your skills pass level 30, each sworn as an oath and each with a signature move of its own.
-Adds mastery to [MMO Skill Tree](https://www.curseforge.com/hytale/mods/mmo-skill-tree): 19 Focuses you buy once and swear to, craft masteries, Eternal ranks, and a Mastery Trainer with daily lessons.
 
 A free content pack. It needs MMO Skill Tree 2.0.0 or newer and Ziggfreed's CommonLib 3.0.0 or newer, on a Hytale Update 7 server. An older copy of the pack is left out of a 2.0 server, and the log says which version to install.
 
@@ -41,29 +40,6 @@ A free content pack. It needs MMO Skill Tree 2.0.0 or newer and Ziggfreed's Comm
 - The oath slots, what each oath costs and the break fee are on CommonLib's Stances screen, and the respec's refund is on Kind Respecs.
 - Updating from the old Mastery Pack? Swap this version in for the old one and keep the pack installed, so each player's old Mastery carries over onto the Focuses at their first join. Anything with no new step goes into their Legacy bank.
 - Every Focus, quest and lesson is a file in the pack. Ship a file with the same name in your own pack to change one. The [mastery docs](https://mmo-skill-tree-docs.ziggfreed.com/docs/mastery/) cover the rest.
-- 19 Focuses: one for each weapon, nine for the elements (Fire, Ice, Water, Lightning, Arcane, Void, Poison, Earth and Life), and the Bulwark for defenders. Each has five steps you buy once and keep.
-- Swear a Focus at the trainer and its weapon or element hits harder, and you get its signature move. An oath costs you some health or mana while it stands. Finish a Focus and the trainer opens a second oath.
-- Craft masteries for Mining, Woodcutting, Harvesting and Enchanting, and a longer Shadowstep. Always on, never in a fight.
-- Eternal ranks you can buy again and again once a Focus or craft is done, with titles for holding 10, 25 and 50 of them.
-- Mastery Points. Every skill pays one at level 15, 30, 45 and on up to 195, waiting in the Mastery section of your achievement book.
-- Essence of Life, the game's own item, which you spend on Focus steps beside your Mastery Points. You can trade it, and you drop it when you die.
-- The Mastery Trainer, up on the dais in the Adventurers' Hall in the Temple Hub, with new lessons every day and a standing that climbs from Newcomer to Grandmaster.
-- Eight quests and six achievements, most of them paying Mastery Points.
-- With the [MMO Skill Bounty Pack](https://www.curseforge.com/hytale/mods/mmo-skill-tree-bounty-board-pack-rich-customizable), the Token Shop sells you up to three Mastery Points a day for Bounty Tokens.
-- Translated into 9 languages.
-
-## How it works
-
-1. Reach the Forgotten Temple and ask the Doorkeeper to take you into the Temple Hub. The Adventurers' Hall is straight ahead. Talk to the Adventurer's Guide at the desk inside the door, and they'll send you to the Mastery Trainer on the dais.
-2. Press F on the trainer and choose "Teach me a Focus." Buy a step with Mastery Points and Essence of Life, then choose "I want to swear or break an oath." to swear it.
-3. Ask "Do you have lessons for me?" for the day's lessons: fell logs, mine ore, catch fish, hunt, use your abilities or craft at a bench. Bring each one back to his board for Essence of Life and standing.
-4. Each rank of standing pays Mastery Points: 3 at Student, rising to 25 at Grandmaster, which also gives you the Grandmaster title. Ask "How am I doing?" to see your rank.
-
-## For server owners
-
-- Without this pack, MMO Skill Tree runs as normal and hides its Mastery tab.
-- Every Focus, signature, craft mastery, price and Eternal title can be switched off or retuned on the owner screens, `/zigadmin`.
-- Every Focus, quest, rank and lesson is a file in the pack. Ship a file with the same name in your own pack to change one. The [mastery docs](https://mmo-skill-tree-docs.ziggfreed.com/docs/mastery/) cover the rest.
 
 ---
 
