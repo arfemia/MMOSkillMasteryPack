@@ -7,7 +7,7 @@
   "Actions": [
     { "ApplyEffect": { "Effect": "Wither", "Duration": { "Base": 2 }, "Control": {} } },
     {
-      "Area": { "Radius": 12, "Allies": true, "Max": 1, "Conditions": [ { "Id": "ZigStatPercent", "Stat": "Health", "Below": 100 } ] },
+      "Area": { "Radius": 12, "Friends": true, "NearestFirst": true, "Max": 1, "Conditions": [ { "Id": "ZigStatPercent", "Stat": "Health", "Below": 100 } ] },
       "Heal": { "Amount": { "Base": 5 } }
     }
   ]

@@ -207,7 +207,7 @@ mastery.focus.poison.signature.desc = When your Poison hit kills a foe, its pois
 mastery.focus.earth.signature = Tectonic
 mastery.focus.earth.signature.desc = Your Earth hit throws the foe into the air. The same foe is not thrown again for 10 seconds.
 mastery.focus.life.signature = Transfusion
-mastery.focus.life.signature.desc = Your Life hit withers the foe so it hits softer, and mends the nearest hurt ally.
+mastery.focus.life.signature.desc = Your Life hit withers the foe so it hits softer, and mends the nearest hurt ally or pet.
 mastery.focus.bulwark.signature = Mountainshield
 mastery.focus.bulwark.signature.desc = Your Shield Slam stuns longer and keeps you safe from hits a moment longer.
 
