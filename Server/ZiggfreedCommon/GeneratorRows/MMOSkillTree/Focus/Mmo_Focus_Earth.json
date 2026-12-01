@@ -3,5 +3,5 @@
   "Parent": "Mmo_Focus_Base_Element",
   "Set": "Focus",
   "Order": 180,
-  "Values": { "Focus": "Earth", "Key": "earth", "Home": "Earth", "Icon": "Rock_Gem_Emerald", "Worth": 5 }
+  "Values": { "Focus": "Earth", "Key": "earth", "Home": "Earth", "Icon": "Rock_Gem_Emerald", "Worth": 5, "SignatureSlots": "|@proc:Mmo_Focus_Earth_Signature.Seconds" }
 }

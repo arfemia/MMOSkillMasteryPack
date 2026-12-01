@@ -3,5 +3,5 @@
   "Parent": "Mmo_Focus_Base_Element",
   "Set": "Focus",
   "Order": 130,
-  "Values": { "Focus": "Water", "Key": "water", "Home": "Ice", "Icon": "Ingredient_Water_Essence", "Worth": 5 }
+  "Values": { "Focus": "Water", "Key": "water", "Home": "Ice", "Icon": "Ingredient_Water_Essence", "Worth": 5, "SignatureSlots": "|@proc:Mmo_Focus_Water_Signature.Seconds" }
 }

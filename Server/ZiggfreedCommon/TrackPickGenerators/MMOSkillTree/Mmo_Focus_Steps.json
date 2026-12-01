@@ -70,7 +70,7 @@
       "FlavorKey": "{Flavor}",
       "TextArgs": {
         "Title": [ "@key:{NameKey}" ],
-        "Flavor": [ "@key:{NameKey}", "@key:{SignatureDesc}" ]
+        "Flavor": [ "@key:{NameKey}", "@key:{SignatureDesc}{SignatureSlots}" ]
       }
     },
     "Icon": "{Icon}",
