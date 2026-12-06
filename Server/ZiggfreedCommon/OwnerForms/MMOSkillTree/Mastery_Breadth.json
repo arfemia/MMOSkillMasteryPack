@@ -1,0 +1,33 @@
+{
+  "$Comment": "The Mastery Pack's Craft Masteries screen on the owner menu (/zigadmin, MMO Skill Tree's section): one row per craft row (GeneratorRows/MMOSkillTree/Breadth: Mining, Woodcutting, Harvesting, Enchanting) and the row they inherit from (Mmo_Breadth_Base, every craft), each opening its switch, what each of its three steps adds and the material its steps cost, beside the value it has without your file, which for a craft row is what it inherits. Every setting is saved straight into mods/ziggfreedcommon/generator-rows.json under that row's id, CommonLib's own binding of that file (the Generator Rows screen edits the same file whole), and the steps are written again from the rows at once. Shadowstep Mastery is one pick, priced on the Mastery Prices screen. Ids lists the rows by name (Mmo_Breadth_*). Every word is a key of mmoskilltree.lang. Shipped only in the Mastery Pack and gated on it and on MMO Skill Tree. Retune this screen (its place on the menu, a bound) in mods/ziggfreedcommon/owner-forms.json under the id Mastery_Breadth.",
+  "Title": "mmoskilltree.mastery.form.breadth.title",
+  "Description": "mmoskilltree.mastery.form.breadth.desc",
+  "Icon": "Tool_Pickaxe_Iron",
+  "Section": "mmoskilltree",
+  "Order": 73,
+  "File": "ziggfreedcommon/generator-rows.json",
+  "Requires": {
+    "Factors": [
+      { "Factor": "hytale:mod_installed", "Param": "Ziggfreed:MMOSkillMasteryPack", "Min": 1 },
+      { "Factor": "hytale:mod_installed", "Param": "Ziggfreed:MMOSkillTree", "Min": 1 }
+    ]
+  },
+  "Entries": { "Ids": [ "Mmo_Breadth_*" ] },
+  "Sections": [
+    {
+      "Fields": [
+        { "Path": "Enabled", "Kind": "Switch", "Label": "mmoskilltree.mastery.form.breadth.enabled", "Hint": "mmoskilltree.mastery.form.breadth.enabled.hint" }
+      ]
+    },
+    {
+      "Heading": "mmoskilltree.mastery.form.breadth.heading.steps",
+      "Note": "mmoskilltree.mastery.form.breadth.steps.note",
+      "Fields": [
+        { "Path": "Values.One", "Kind": "Number", "Label": "mmoskilltree.mastery.form.breadth.one", "Hint": "mmoskilltree.mastery.form.breadth.one.hint", "Min": 0, "Max": 50 },
+        { "Path": "Values.Two", "Kind": "Number", "Label": "mmoskilltree.mastery.form.breadth.two", "Hint": "mmoskilltree.mastery.form.breadth.two.hint", "Min": 0, "Max": 50 },
+        { "Path": "Values.Three", "Kind": "Number", "Label": "mmoskilltree.mastery.form.breadth.three", "Hint": "mmoskilltree.mastery.form.breadth.three.hint", "Min": 0, "Max": 50 },
+        { "Path": "Values.Material", "Kind": "Text", "Label": "mmoskilltree.mastery.form.breadth.material", "Hint": "mmoskilltree.mastery.form.breadth.material.hint" }
+      ]
+    }
+  ]
+}

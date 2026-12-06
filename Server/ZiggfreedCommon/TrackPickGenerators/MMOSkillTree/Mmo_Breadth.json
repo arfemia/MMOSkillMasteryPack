@@ -1,0 +1,67 @@
+{
+  "$Comment": [
+    "Every craft mastery's three steps, from one template: the Mmo_Breadth rows (GeneratorRows/MMOSkillTree/Breadth,",
+    "one row a craft: Mining, Woodcutting, Harvesting, Enchanting) times the three step rows below. Each step is",
+    "Mmo_Breadth_<Skill>_<Step> on the craft's own track (Track), priced by its tier skeleton (Base",
+    "Mmo_Mastery_Tier_<Tier>, the one price table, under Mmo_Mastery, which carries ResetsAs Mastery and the Mastery",
+    "Trainer's Where), so it costs no talent points and is bought from the trainer. A step opens at its level in the",
+    "craft (At 30, 50, 70) once the step before it is owned (Prerequisites, so the three are bought in order), costs",
+    "Count of the row's Material besides its tier's price, and adds the row's One, Two or Three to the row's Stat.",
+    "",
+    "A craft mastery is always yours once bought: never sworn (no Stance), never in a fight (none of its stats is in",
+    "a combat family), and it asks nothing beyond its level and the step before it, so a one-time update of an older",
+    "save can hand it over free. The Mastery respec clears it and gives back its points, its materials and most of",
+    "its Essence of Life.",
+    "",
+    "Why the grant lists are keyed by tokens: a row binds only plain values, so one template cannot bind a grant to",
+    "a tool for one craft and to a station for another. The template writes each shape of grant under a key the",
+    "rows fill: the Stat while one of the skill's own tools is in hand ({WhileTool}), while working at the row's two",
+    "stations ({WhileStation}), or always ({Always}). Each row turns exactly one of them into Grants and leaves the",
+    "rest empty (Mmo_Breadth_Base), and a key that fills to nothing is left out of the step with its list.",
+    "",
+    "The words are one family key: mastery.breadth.name reads <Skill> Mastery <Step>, and mastery.breadth.<Lang>.desc",
+    "says what the craft's steps do and when. A pack adds a craft with one row file (its Skill, Lang, Icon, Stat,",
+    "Material and one grant switch) and its one description line; its Eternal rank follows from the same row. The",
+    "step ids are saved in every buyer's record and named by the converter of older saves: never change IdPattern",
+    "or a step's Step. A hand-written TrackPicks file of a generated id replaces that step, and",
+    "mods/ziggfreedcommon/track-picks.json retunes or switches off one step by its id."
+  ],
+  "Base": "Mmo_Mastery_Tier_{Tier}",
+  "IdPattern": "Mmo_Breadth_{Skill}_{Step}",
+  "ForEach": [
+    { "Source": "ziggfreedcommon:rows", "Filter": { "Set": "Mmo_Breadth" } },
+    {
+      "Values": [
+        { "Step": "I", "Tier": "I", "At": 30, "StepOrder": 901, "Count": 1, "Amount": "{One}", "Before": "" },
+        { "Step": "II", "Tier": "II", "At": 50, "StepOrder": 902, "Count": 2, "Amount": "{Two}", "Before": "Mmo_Breadth_{Skill}_I" },
+        { "Step": "III", "Tier": "III", "At": 70, "StepOrder": 903, "Count": 3, "Amount": "{Three}", "Before": "Mmo_Breadth_{Skill}_II" }
+      ]
+    }
+  ],
+  "Child": {
+    "Track": "{Skill}",
+    "Text": {
+      "TitleKey": "mmoskilltree.mastery.breadth.name",
+      "FlavorKey": "mmoskilltree.mastery.breadth.{Lang}.desc",
+      "TextArgs": {
+        "Title": [ "@key:mmoskilltree.skill.{Lang}", "{Step}" ]
+      }
+    },
+    "Icon": "{Icon}",
+    "Order": "{StepOrder}",
+    "At": "{At}",
+    "Prerequisites": [ "{Before}" ],
+    "Cost": {
+      "Price": { "Items": [ { "Item": "{Material}", "Count": "{Count}" } ] }
+    },
+    "{WhileTool}": [
+      { "Kind": "Stat", "Stat": "{Stat}", "Add": "{Amount}", "While": [ { "Id": "MmoToolSkill", "Skill": "{Skill}" } ] }
+    ],
+    "{WhileStation}": [
+      { "Kind": "Stat", "Stat": "{Stat}", "Add": "{Amount}", "While": [ { "Id": "ZigWorkingAt", "Stations": [ "{StationOne}", "{StationTwo}" ] } ] }
+    ],
+    "{Always}": [
+      { "Kind": "Stat", "Stat": "{Stat}", "Add": "{Amount}" }
+    ]
+  }
+}

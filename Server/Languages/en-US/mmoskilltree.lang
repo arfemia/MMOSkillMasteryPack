@@ -1,4 +1,5 @@
-# MMOSkillMasteryPack - quest titles + flavor, mastery track names, and other display text.
+# MMOSkillMasteryPack - quest titles + flavor, the Focuses, oaths, crafts and Eternal ranks, the trainer's
+# lines, the owner screens, and other display text.
 # Keys are bare; Hytale's I18nModule prepends the filename, so each loads as
 # mmoskilltree.<key> and the mod resolves it by convention (quest.<id>.title / .flavor,
 # shop.<id>.title / .desc, ...). The Mastery Point wallet's name and the Mastery Point
@@ -8,7 +9,7 @@
 
 # --- Quests (quest.<id>.title / .flavor, resolved by convention; matches the bounty pattern) ---
 quest.meet_the_mastery_trainer.title = A Word with the Trainer
-quest.meet_the_mastery_trainer.flavor = There's somebody else down here you should meet. They teach mastery. Cross the landing and say hello.
+quest.meet_the_mastery_trainer.flavor = There's somebody else in this hall you should meet. They teach mastery. They're up on the dais in the court, so go and say hello.
 quest.mastery_tribute.title = The Trainer's Due
 quest.mastery_tribute.flavor = Bring me essence and a few linen scraps, and put down some beasts on the way. I will give you something worth the walk. What, I could not tell you.
 quest.pack_first_milestone.title = The First Milestone
@@ -22,9 +23,13 @@ quest.pack_path_of_mastery.flavor = One good skill is not enough for what I teac
 quest.pack_mastery_tithe.title = Mastery Tithe
 quest.pack_mastery_tithe.flavor = The mastery codex takes a tithe of blood and timber. Put down a few creatures and chop a few logs.
 quest.mastery_tithe_credit.title = What You Already Paid
-quest.mastery_tithe_credit.flavor = I kept count of every tithe you sent me. Come and find me in the Forgotten Temple, and we will settle what all of it is worth now.
+quest.mastery_tithe_credit.flavor = I kept count of every tithe you sent me. Come and find me in the Adventurers' Hall, and we will settle what all of it is worth now.
 quest.mastery_lesson_week.title = A Week of Lessons
 quest.mastery_lesson_week.flavor = Do my lessons through the week and come back to me once you have a handful done. A missed day or two will not cost you the week.
+quest.mastery_first_oath.title = The First Oath
+quest.mastery_first_oath.flavor = A Focus you never swear to does you no good in a fight. Buy the Vow of a weapon, an element or the Bulwark, then come and swear it in front of me.
+quest.mastery_second_oath.title = The Second Oath
+quest.mastery_second_oath.flavor = You finished a Focus. Most people stop there. Go and fight out in the world with an oath sworn. Come back after, and I will make room for a second.
 
 # --- The Mastery Trainer's lessons (board contracts; quest.<id>.title / .flavor) ---
 quest.mmo_lesson_timber.title = Felling Practice
@@ -59,6 +64,16 @@ objective.text.mastery_lesson.chop_logs = Chop {0} logs
 objective.text.mastery_lesson.mine_ore = Mine {0} ore
 objective.text.mastery_lesson.week = Finish {0} of the Mastery Trainer's lessons
 
+# --- The oath quests' step lines (a step's own TextKey; {0} = the amount) ---
+objective.text.mastery_first_oath.swear = Buy a Vow and swear it at the Mastery Trainer
+objective.text.mastery_second_oath.foes = Defeat {0} foes out in the world with an oath sworn
+
+# --- The trainer's material tables (lootable.<id>.title / .flavor, how a Lootable reward reads) ---
+lootable.mmo_mastery_focus_materials.title = Focus Materials
+lootable.mmo_mastery_focus_materials.flavor = A Voidheart, or essences of one element.
+lootable.mmo_mastery_element_pair.title = Element Essences
+lootable.mmo_mastery_element_pair.flavor = Essences of one element, picked at random.
+
 # --- The lessons board (board.<id>.title / .desc, and its bands' badges) ---
 board.mmo_mastery_lessons.title = The Trainer's Lessons
 board.mmo_mastery_lessons.desc = Fresh lessons every morning, each one done out in the world. Collect what a lesson pays here at the board. The further you rise with me, the more lessons I post for you.
@@ -70,7 +85,7 @@ board.mmo_mastery_lessons.grade.master = Master's
 
 # --- Mastery Trainer's Favor, the trainer's reputation (name, description, rank names, How to earn lines) ---
 reputation.mmo_mastery_trainer.name = Mastery Trainer's Favor
-reputation.mmo_mastery_trainer.flavor = The trainer in the Forgotten Temple keeps count of every lesson you finish. Each rank you reach pays out in the Mastery section of your achievement book.
+reputation.mmo_mastery_trainer.flavor = The trainer in the Adventurers' Hall keeps count of every lesson you finish. Each rank you reach pays out in the Mastery section of your achievement book.
 reputation.mmo_mastery_trainer.rank.neutral = Newcomer
 reputation.mmo_mastery_trainer.rank.friendly = Student
 reputation.mmo_mastery_trainer.rank.honored = Trusted Student
@@ -79,141 +94,13 @@ reputation.mmo_mastery_trainer.rank.exalted = Master
 reputation.mmo_mastery_trainer.rank.mastery_trainer_tier_1 = Master II
 reputation.mmo_mastery_trainer.rank.mastery_trainer_tier_2 = Master III
 reputation.mmo_mastery_trainer.rank.mastery_trainer_tier_3 = Grandmaster
-reputation.mmo_mastery_trainer.earn.lessons = Do the lessons on the Mastery Trainer's board in the Forgotten Temple.
+reputation.mmo_mastery_trainer.earn.lessons = Do the lessons on the Mastery Trainer's board in the Adventurers' Hall.
 reputation.mmo_mastery_trainer.earn.due = Pay the trainer's daily due.
 reputation.mmo_mastery_trainer.earn.tasks = Finish the trainer's other tasks.
 reputation.mmo_mastery_trainer.earn.week = A week of lessons pays extra.
 
-# --- Token Shop offers shipped by this pack (explicit titleKey/descriptionKey -> these keys) ---
-shop.convert_mastery_point.title = Mastery Infusion
-shop.convert_mastery_point.desc = Convert your earnings into deeper mastery.
-
 # --- Counted reward-chip label (the Currency reward kind; {0} = Amount) ---
 reward.currency.mastery_point = +{0} Mastery Points
-
-# --- Mastery track titles (mastery.<trackId>.title, resolved by convention; trackId = filename lowercased) ---
-mastery.archery_mastery.title = Archery Mastery
-mastery.artillery_mastery.title = Artillery Mastery
-mastery.axes_mastery.title = Axes Mastery
-mastery.blunt_mastery.title = Blunt Mastery
-mastery.daggers_mastery.title = Daggers Mastery
-mastery.polearms_mastery.title = Polearms Mastery
-mastery.staves_mastery.title = Staves Mastery
-mastery.swords_mastery.title = Swords Mastery
-mastery.unarmed_mastery.title = Unarmed Mastery
-mastery.mining_mastery.title = Mining Mastery
-mastery.woodcutting_mastery.title = Woodcutting Mastery
-mastery.harvesting_mastery.title = Harvesting Mastery
-mastery.fireball_mastery.title = Fireball Mastery
-mastery.magic_mastery.title = Magic Mastery
-mastery.acrobatics_mastery.title = Acrobatics Mastery
-mastery.enchanting_mastery.title = Enchanting Mastery
-mastery.fishing_mastery.title = Fishing Mastery
-mastery.shadowstep_mastery.title = Shadowstep Mastery
-mastery.shield_slam_mastery.title = Shield Slam Mastery
-mastery.whirlwind_mastery.title = Whirlwind Mastery
-mastery.piercing_shot_mastery.title = Piercing Shot Mastery
-mastery.meteor_mastery.title = Meteor Mastery
-mastery.defense_mastery.title = Block Mastery
-
-# --- Structural tier names (mastery.node.<tail>.title / .desc). The mod composes a fanned
-#     node's title as "<track title>: <tier name>" via its mastery.node_title.format key, so
-#     ONE key per template tier localizes every track that extends combat6_standard, custom
-#     skills included. A per-node mastery.<nodeId>.title key always wins over composition.
-#     The desc takes {0} = localized track title, {1} = localized target skill name. ---
-mastery.node.t1_dmg.title = Sharpened
-mastery.node.t1_combo.title = Combo Master
-mastery.node.t2_life.title = Vampiric
-mastery.node.t2_cd.title = Swift
-mastery.node.eternal.title = Eternal
-mastery.node.eternal.desc = Each purchase adds a sliver of {0} damage, and each costs more than the last. There is no limit.
-
-# --- Capstone node titles (the per-track {{capDisplay}} template param) ---
-mastery.arc_t3_cap.title = Eagle Eye
-mastery.art_t3_cap.title = Demolition Expert
-mastery.axe_t3_cap.title = Rampage
-mastery.blu_t3_cap.title = Skullbreaker
-mastery.dag_t3_cap.title = Assassin's Mark
-mastery.def_t3_cap.title = Blood Pact
-mastery.mag_t3_cap.title = Archwizard
-mastery.mag_archmagus.title = Magic Mastery: Archmagus
-mastery.pol_t3_cap.title = Phalanx
-mastery.sta_t3_cap.title = Archmage's Focus
-mastery.swo_t3_cap.title = Masterwork Blade
-mastery.una_t3_cap.title = Iron Body
-
-# --- Hand-authored node titles (per-node keys; these win over structural composition,
-#     which matters for ids that reuse a template tail like t1_dmg or eternal) ---
-mastery.acr_t1.title = Acrobatics Mastery I
-mastery.acr_t2.title = Acrobatics Mastery II
-mastery.acr_t3.title = Acrobatics Mastery III
-mastery.acr_eternal.title = Acrobatics Mastery: Eternal
-mastery.enc_t1.title = Enchanting Mastery I
-mastery.enc_t2.title = Enchanting Mastery II
-mastery.enc_t3.title = Enchanting Mastery III
-mastery.enc_eternal.title = Enchanting Mastery: Eternal
-mastery.fb_t1_dmg.title = Searing Touch
-mastery.fb_t1_cd.title = Quickcast
-mastery.fb_t2_radius.title = Inferno Radius
-mastery.fb_t2_pierce.title = Burning Pierce
-mastery.fb_t3_inferno.title = Inferno
-mastery.fb_eternal.title = Eternal Flame
-mastery.fis_t1.title = Fishing Mastery I
-mastery.fis_t2.title = Fishing Mastery II
-mastery.fis_t3.title = Fishing Mastery III
-mastery.fis_eternal.title = Fishing Mastery: Eternal
-mastery.har_t1.title = Harvesting Mastery I
-mastery.har_t2.title = Harvesting Mastery II
-mastery.har_t3.title = Harvesting Mastery III
-mastery.har_eternal.title = Harvesting Mastery: Eternal
-mastery.met_t1.title = Meteor Strike I
-mastery.met_t2.title = Meteor Strike II
-mastery.met_t3.title = Meteor Strike III
-mastery.met_t4.title = Meteor Strike IV
-mastery.met_eternal.title = Eternal Cataclysm
-mastery.min_t1.title = Mining Mastery I
-mastery.min_t2.title = Mining Mastery II
-mastery.min_t3.title = Mining Mastery III
-mastery.min_eternal.title = Mining Mastery: Eternal
-mastery.ps_t1_dmg.title = Heavy Draw
-mastery.ps_t1_cd.title = Snapshot
-mastery.ps_t2_pierce.title = Deep Pierce
-mastery.ps_t3_hawkshot.title = Hawkshot
-mastery.ps_eternal.title = Eternal Arrow
-mastery.sst_t1_range.title = Long Step
-mastery.sst_t1_cd.title = Swift Step
-mastery.sst_t1_cheap.title = Frugal Step
-mastery.sst_t2_phantom.title = Phantom Mastery
-mastery.sst_t3_voidwalk.title = Voidwalk
-mastery.sst_eternal.title = Eternal Shadow
-mastery.ss_t1_dmg.title = Bulwark
-mastery.ss_t1_cd.title = Tower Stance
-mastery.ss_t2_stagger.title = Stagger
-mastery.ss_t3_mountainshield.title = Mountainshield
-mastery.ss_eternal.title = Eternal Wall
-mastery.ww_t1_dmg.title = Sharp Edges
-mastery.ww_t1_cd.title = Spinning Top
-mastery.ww_t2_radius.title = Wide Arc
-mastery.ww_t3_tempest.title = Tempest
-mastery.ww_eternal.title = Eternal Storm
-mastery.woo_t1.title = Woodcutting Mastery I
-mastery.woo_t2.title = Woodcutting Mastery II
-mastery.woo_t3.title = Woodcutting Mastery III
-mastery.woo_eternal.title = Woodcutting Mastery: Eternal
-
-# --- Hand-authored eternal node descriptions ---
-mastery.acr_eternal.desc = Each purchase nudges your acrobatics mastery bonus-drop chance higher; each costs more than the last.
-mastery.enc_eternal.desc = Each purchase nudges your enchanting mastery bonus-drop chance higher; each costs more than the last.
-mastery.fb_eternal.desc = Each purchase stokes Fireball's damage a little further; each costs more than the last.
-mastery.fis_eternal.desc = Each purchase nudges your fishing mastery bonus-drop chance higher; each costs more than the last.
-mastery.har_eternal.desc = Each purchase nudges your harvesting mastery bonus-drop chance higher; each costs more than the last.
-mastery.met_eternal.desc = Each purchase shaves Meteor's cooldown and stokes its damage; each costs more than the last.
-mastery.min_eternal.desc = Each purchase nudges your mining mastery bonus-drop chance higher; each costs more than the last.
-mastery.ps_eternal.desc = Each purchase sharpens Piercing Shot's damage (swing and cast); each costs more than the last.
-mastery.sst_eternal.desc = Each purchase shaves Shadowstep's cooldown; each costs more than the last.
-mastery.ss_eternal.desc = Each purchase hardens Shield Slam's damage; each costs more than the last.
-mastery.ww_eternal.desc = Each purchase whets Whirlwind's damage (swing and cast); each costs more than the last.
-mastery.woo_eternal.desc = Each purchase nudges your woodcutting mastery bonus-drop chance higher; each costs more than the last.
 
 # --- Achievements (achievement.<id>.title / .desc, resolved by convention) ---
 achievement.pack_first_mastery_milestone.title = Mastery Apprentice
@@ -252,38 +139,132 @@ objective.mastery_trainer.tier_1 = Reach Master II with the Mastery Trainer
 objective.mastery_trainer.tier_2 = Reach Master III with the Mastery Trainer
 objective.mastery_trainer.tier_3 = Reach Grandmaster with the Mastery Trainer
 
-# --- The Grandmaster title (title.<id>.name / .flavor / .display, {0} = the player's name) ---
-title.mmo_mastery_grandmaster.name = Grandmaster
-title.mmo_mastery_grandmaster.flavor = Reached Grandmaster with the Mastery Trainer.
-title.mmo_mastery_grandmaster.display = {0}, Grandmaster
+# --- The trainer's rank titles and the hoarding titles (title.<id>.name / .flavor / .display, {0} = the player's name).
+#     The Grandmaster title ships with MMO Skill Tree under its own id. ---
+title.mmo_mastery_student.name = Student
+title.mmo_mastery_student.flavor = Reached Student with the Mastery Trainer.
+title.mmo_mastery_student.display = {0} the Student
+title.mmo_mastery_trusted_student.name = Trusted Student
+title.mmo_mastery_trusted_student.flavor = Reached Trusted Student with the Mastery Trainer.
+title.mmo_mastery_trusted_student.display = {0}, Trusted Student
+title.mmo_mastery_adept.name = Adept
+title.mmo_mastery_adept.flavor = Reached Adept with the Mastery Trainer.
+title.mmo_mastery_adept.display = {0} the Adept
+title.mmo_mastery_master.name = Master
+title.mmo_mastery_master.flavor = Reached Master with the Mastery Trainer.
+title.mmo_mastery_master.display = {0} the Master
+title.mmo_mastery_master_ii.name = Seasoned Master
+title.mmo_mastery_master_ii.flavor = Reached Master II with the Mastery Trainer.
+title.mmo_mastery_master_ii.display = {0}, Seasoned Master
+title.mmo_mastery_master_iii.name = High Master
+title.mmo_mastery_master_iii.flavor = Reached Master III with the Mastery Trainer.
+title.mmo_mastery_master_iii.display = {0}, High Master
+title.mmo_mastery_essence_gatherer.name = Essence Gatherer
+title.mmo_mastery_essence_gatherer.flavor = Earned Essence Hoarder I.
+title.mmo_mastery_essence_gatherer.display = {0}, Essence Gatherer
+title.mmo_mastery_essence_hoarder.name = Essence Hoarder
+title.mmo_mastery_essence_hoarder.flavor = Earned Essence Hoarder II.
+title.mmo_mastery_essence_hoarder.display = {0} the Essence Hoarder
+title.mmo_mastery_studious.name = The Studious
+title.mmo_mastery_studious.flavor = Earned Mastery Hoarder.
+title.mmo_mastery_studious.display = {0} the Studious
 
-# --- Damage-school mastery tracks (mastery.<trackId>.title, resolved by convention) ---
-mastery.fire_school_mastery.title = Fire Mastery
-mastery.ice_school_mastery.title = Ice Mastery
-mastery.lightning_school_mastery.title = Lightning Mastery
-mastery.water_school_mastery.title = Water Mastery
-mastery.arcane_school_mastery.title = Arcane Mastery
-mastery.void_school_mastery.title = Void Mastery
-mastery.poison_school_mastery.title = Poison Mastery
+# --- Focus signatures: each Focus's Signature step, its name and what it does (mastery.focus.<focus>.signature
+#     and .desc, focus lower-cased). The step generator binds them; the numbers live in the signature's proc or
+#     ability mod file, so these lines carry none. ---
+mastery.focus.archery.signature = Hawkshot
+mastery.focus.archery.signature.desc = Your Piercing Shot hits a little harder and passes through another foe.
+mastery.focus.artillery.signature = Demolition Expert
+mastery.focus.artillery.signature.desc = Your shots make the foe they hit and every foe near it flinch. It needs a few seconds before it works again.
+mastery.focus.axes.signature = Tempest
+mastery.focus.axes.signature.desc = Your Tempest is ready again sooner.
+mastery.focus.blunt.signature = Skullbreaker
+mastery.focus.blunt.signature.desc = A charged mace swing staggers the foe for a moment, a little shorter each time you stagger the same foe.
+mastery.focus.daggers.signature = Voidwalk
+mastery.focus.daggers.signature.desc = Your Shadowstep is ready again sooner.
+mastery.focus.polearms.signature = Spearpoint
+mastery.focus.polearms.signature.desc = Catch a foe on the tip of your spear and it is rooted in place for a moment, a little shorter each time you catch the same foe.
+mastery.focus.staves.signature = Quarterstaff
+mastery.focus.staves.signature.desc = A staff swing knocks back every foe close around you. It needs a few seconds before it works again.
+mastery.focus.swords.signature = Masterwork Blade
+mastery.focus.swords.signature.desc = A critical sword hit breaks the foe's guard and makes it flinch. The same foe is not affected again for {0, number} {0, plural, one {second} other {seconds}}.
+mastery.focus.swords.signature.desc.unset = A critical sword hit breaks the foe's guard and makes it flinch. The same foe is not affected again for a while.
+mastery.focus.unarmed.signature = Iron Body
+mastery.focus.unarmed.signature.desc = The last punch of a combo gets some of your stamina back.
+mastery.focus.fire.signature = Pyroclasm
+mastery.focus.fire.signature.desc = Your Fireball bursts wider and is ready again sooner.
+mastery.focus.ice.signature = Deep Freeze
+mastery.focus.ice.signature.desc = Your Ice hits sometimes freeze the foe solid for a moment, a little shorter each time you freeze the same foe.
+mastery.focus.lightning.signature = Thunderhead
+mastery.focus.lightning.signature.desc = Your Lightning hit staggers the foe and everything standing near it. It needs a few seconds before it works again.
+mastery.focus.water.signature = High Tide
+mastery.focus.water.signature.desc = Your Water hit washes the foe back and slows it, at most once every {0, number} {0, plural, one {second} other {seconds}}, a little shorter each time you slow the same foe.
+mastery.focus.water.signature.desc.unset = Your Water hit washes the foe back and slows it now and then, a little shorter each time you slow the same foe.
+mastery.focus.arcane.signature = Leyline
+mastery.focus.arcane.signature.desc = Your Arcane hits slow the foe to half speed for a moment, a little shorter each time you slow the same foe.
+mastery.focus.void.signature = Event Horizon
+mastery.focus.void.signature.desc = Your Void hit drags the foe and everything near it toward you. It needs a few seconds before it works again.
+mastery.focus.poison.signature = Blightbloom
+mastery.focus.poison.signature.desc = When your Poison hit kills a foe, its poison spreads to the foes around it.
+mastery.focus.earth.signature = Tectonic
+mastery.focus.earth.signature.desc = Your Earth hit throws the foe into the air. The same foe is not thrown again for {0, number} {0, plural, one {second} other {seconds}}.
+mastery.focus.earth.signature.desc.unset = Your Earth hit throws the foe into the air. The same foe is not thrown again for a while.
+mastery.focus.life.signature = Transfusion
+mastery.focus.life.signature.desc = Your Life hit withers the foe so it hits softer, and mends the nearest hurt ally or pet.
+mastery.focus.bulwark.signature = Mountainshield
+mastery.focus.bulwark.signature.desc = Your Shield Slam stuns longer and keeps you safe from hits a moment longer.
 
-# --- School tier names (mastery.node.<tail>.title; composed as "<track>: <tier>") ---
-mastery.node.t1_pct.title = Attunement
-mastery.node.t1_flat.title = Empowerment
-mastery.node.t2_resist.title = Warding
-mastery.node.f1_focus.title = Focus
-mastery.node.f2_finesse.title = Finesse
-mastery.node.f3_secret.title = Hidden Art
-mastery.node.t4_cd.title = Ascendant Flow
-mastery.node.t4_flat.title = Ascendant Might
+# --- The Focuses' names (mastery.focus.<focus>.name, focus lower-cased), bound by the step generator ---
+mastery.focus.archery.name = Archery
+mastery.focus.artillery.name = Artillery
+mastery.focus.axes.name = Axes
+mastery.focus.blunt.name = Blunt
+mastery.focus.daggers.name = Daggers
+mastery.focus.polearms.name = Polearms
+mastery.focus.staves.name = Staves
+mastery.focus.swords.name = Swords
+mastery.focus.unarmed.name = Unarmed
+mastery.focus.fire.name = Fire
+mastery.focus.ice.name = Ice
+mastery.focus.water.name = Water
+mastery.focus.lightning.name = Lightning
+mastery.focus.arcane.name = Arcane
+mastery.focus.void.name = Void
+mastery.focus.poison.name = Poison
+mastery.focus.earth.name = Earth
+mastery.focus.life.name = Life
+mastery.focus.bulwark.name = Bulwark
 
-# --- School capstone names (per-node keys; these win over tier composition) ---
-mastery.fire_t3_cap.title = Pyroclasm
-mastery.ice_t3_cap.title = Absolute Zero
-mastery.lightning_t3_cap.title = Thunderhead
-mastery.water_t3_cap.title = High Tide
-mastery.arcane_t3_cap.title = Resonance
-mastery.void_t3_cap.title = Event Horizon
-mastery.poison_t3_cap.title = Blightbloom
+# --- A Focus's steps, one line a step for every Focus: in a name {0} is the Focus; in a description {0} is the
+#     Focus and {1} its signature's own line. The step's numbers show on their own beside it, so these carry none. ---
+mastery.focus.step.vow = {0} Vow
+mastery.focus.step.path_line = {0} Path of Strength
+mastery.focus.step.path_guard = {0} Path of Guarding
+mastery.focus.step.honed_i = {0} Honed I
+mastery.focus.step.honed_ii = {0} Honed II
+mastery.focus.step.vow.weapon.desc = The first step of the {0} Focus, and the one you swear. It makes your hits with this weapon stronger. Every step of a Focus you buy is yours to keep, but none of them counts unless the Focus is sworn at the Mastery Trainer. A sworn weapon Focus takes some of your max health until you break the oath.
+mastery.focus.step.vow.element.desc = The first step of the {0} Focus, and the one you swear. It makes your {0} hits stronger. Every step of a Focus you buy is yours to keep, but none of them counts unless the Focus is sworn at the Mastery Trainer. A sworn element Focus takes some of your max mana until you break the oath.
+mastery.focus.step.vow.defense.desc = The first step of the {0}, and the one you swear. It gives you more health. Every step of a Focus you buy is yours to keep, but none of them counts unless the Focus is sworn at the Mastery Trainer. While the {0} is sworn, every blow you strike lands a little softer, until you break the oath.
+mastery.focus.step.path_line.weapon.desc = One of two Paths: your hits with this weapon get stronger still. Choosing one Path closes the other.
+mastery.focus.step.path_line.element.desc = One of two Paths: your {0} hits get stronger still. Choosing one Path closes the other.
+mastery.focus.step.path_line.defense.desc = One of two Paths: you get more health still. Choosing one Path closes the other.
+mastery.focus.step.path_guard.weapon.desc = One of two Paths: it guards you against weapon blows and arrows. Choosing one Path closes the other.
+mastery.focus.step.path_guard.element.desc = One of two Paths: it guards you against {0}. Choosing one Path closes the other.
+mastery.focus.step.path_guard.defense.desc = One of two Paths: your Guardian's Call lasts longer. Choosing one Path closes the other.
+mastery.focus.step.signature.desc = {1} It opens once you have chosen a Path, and works only while {0} is sworn.
+mastery.focus.step.honed.weapon.desc = Hones the {0} Focus further: your hits with this weapon get stronger still, while it is sworn.
+mastery.focus.step.honed.element.desc = Hones the {0} Focus further: your {0} hits get stronger still, while it is sworn.
+mastery.focus.step.honed.defense.desc = Hones the {0} further: more health, while it is sworn.
+mastery.focus.step.honed_ii.desc = The last step of the {0} Focus. Own it and the Focus is finished, and the Mastery Trainer will set you the task that opens a second oath.
+
+# --- The oath set: its page's name and line, each kind's name (what a full kind reads as), and the second oath's key ---
+mastery.oath.title = Oaths
+mastery.oath.lead = Swear a Focus whose Vow you own into an open oath. Only sworn Focuses count in a fight, and each oath takes something from you while it stands, given back the moment you break it. Breaking an oath has a price. Finish a Focus and the Mastery Trainer's quest The Second Oath opens a second oath.
+mastery.oath.kind.weapon = Weapon Focuses
+mastery.oath.kind.element = Element Focuses
+mastery.oath.kind.defense = Bulwark
+mastery.focus.slot_ii.name = Second Oath
+mastery.focus.slot_ii.desc = Lets you hold a second Focus sworn at the Mastery Trainer. The trainer's quest The Second Oath teaches it once you have finished a Focus.
 
 # Mastery Trainer conversation
 dialogue.mmo_mastery_trainer.ready_generic.text = Back, and carrying something. Set it down and let us see it.
@@ -291,10 +272,152 @@ dialogue.mmo_mastery_trainer.menu.text = The disciplines are here when you want 
 dialogue.mmo_mastery_trainer.menu.opt.quests = What tasks do you have for me?
 dialogue.mmo_mastery_trainer.menu.opt.lessons = Do you have lessons for me?
 dialogue.mmo_mastery_trainer.menu.opt.standing = How am I doing?
-dialogue.mmo_mastery_trainer.menu.opt.mastery = Show me my mastery.
+dialogue.mmo_mastery_trainer.menu.opt.mastery = Teach me a Focus.
+dialogue.mmo_mastery_trainer.menu.opt.oath = I want to swear or break an oath.
+dialogue.mmo_mastery_trainer.menu.opt.focus = What is a Focus?
 dialogue.mmo_mastery_trainer.menu.opt.farewell = Farewell.
+dialogue.mmo_mastery_trainer.about_focus.text = A Focus is one discipline, taken all the way. A weapon, an element, or the Bulwark, for those who stand in front.\nBuy its steps from me with the points your skills earn and some <b>Essence of Life</b>. What you buy, you keep.\nSworn, a Focus makes its weapon or its element hit harder, and its own move is yours to use.
+dialogue.mmo_mastery_trainer.about_focus.opt.oath = What does an oath cost?
+dialogue.mmo_mastery_trainer.about_focus.opt.second = Can I hold more than one?
+dialogue.mmo_mastery_trainer.about_oath.text = Swear a Focus here, with me. Swearing costs nothing.\nAn oath takes something while it stands. A weapon oath takes some of your health, an element oath some of your mana, and the Bulwark takes some of the force out of every blow you strike.\nBreak it here and all of that comes back. Breaking costs <b>Essence of Life</b>, so choose with some care.
+dialogue.mmo_mastery_trainer.about_second.text = You start with room for one oath.\nFinish one Focus, every step of it, and I will set you a task. Do it, and a second oath opens.\nOnly one of your oaths may be a weapon. A weapon with an element, an element with the Bulwark, two elements: those I allow.
+dialogue.mmo_mastery_trainer.first_oath_offer.text = You can own a Focus and never swear to it. Most people do.\nBuy the Vow of a weapon, an element or the Bulwark from me, then come back and swear it here. A Vow opens once its skill has grown far enough.
+dialogue.mmo_mastery_trainer.first_oath_offer.opt.accept = I will swear one.
+dialogue.mmo_mastery_trainer.first_oath_active.text = Buy the Vow of a Focus from me, then swear it here, in front of me.\nNot sure which? Ask me what a Focus is first.
+dialogue.mmo_mastery_trainer.first_oath_sworn.text = There. Sworn, and you felt it.\nWhile it stands, your Focus counts in every fight. You can break it here if you change your mind, but it will cost you.
+dialogue.mmo_mastery_trainer.first_oath_sworn.opt.done = It is sworn.
+dialogue.mmo_mastery_trainer.second_oath_offer.text = Every step of a Focus, bought. Not many get that far.\nI can make room for a second oath. Show me the one you hold is worth it first: take it out into the world and put down <b>foes</b> with it sworn. A foe that falls while you hold no oath does not count. Then come back to me.
+dialogue.mmo_mastery_trainer.second_oath_offer.opt.accept = I will show you.
+dialogue.mmo_mastery_trainer.second_oath_active.text = Out you go, and keep your oath sworn. The fighting is done out in the world.\nNothing in this hall will fight you back, so do not bother trying.
+dialogue.mmo_mastery_trainer.second_oath_ready.text = Back on your own feet. Good.\nCollect what I owe you, and a second oath is yours to swear.
+dialogue.mmo_mastery_trainer.second_oath_ready.opt.collect = Let me collect it.
 dialogue.mmo_mastery_trainer.lessons_fresh.text = My board has fresh lessons on it today. Every one of them is done out in the world.\nFinish one and come back here to collect what it pays.
 dialogue.mmo_mastery_trainer.tithe_credit.text = You sent me a tithe for a long while, and I kept count.\nI teach lessons now, and I pay as you rise. What you already gave counts.
 dialogue.mmo_mastery_trainer.tithe_credit.opt.collect = What does it count for?
-dialogue.mmo_mastery_trainer.first_words.text = So the guide sent you down after all.\nA skill does not stop where its levels do. What comes after is what I teach. I call it mastery.
+dialogue.mmo_mastery_trainer.first_words.text = So the guide sent you over after all.\nA skill does not stop where its levels do. What comes after is what I teach: a Focus, one weapon or one element taken all the way, and sworn.
 dialogue.mmo_mastery_trainer.first_words.opt.hail = The guide spoke of you.
+
+# Craft masteries, Eternal ranks and the Mastery respec
+mastery.breadth.name = {0} Mastery {1}
+mastery.breadth.mining.desc = Counts while you hold a pickaxe: a better chance of a bonus find from every block you break. Yours for good once bought, with or without an oath, and never part of a fight.
+mastery.breadth.woodcutting.desc = Counts while you hold a hatchet: every block breaks a little faster. Yours for good once bought, with or without an oath, and never part of a fight.
+mastery.breadth.harvesting.desc = A better chance of a bonus find from everything you harvest by hand. Yours for good once bought, with or without an oath, and never part of a fight.
+mastery.breadth.enchanting.desc = Counts while you work at a Disenchanting Table: a better chance at what it finds. Yours for good once bought, with or without an oath, and never part of a fight.
+mastery.breadth.shadowstep.name = Shadowstep Mastery
+mastery.breadth.shadowstep.desc = Your Shadowstep carries you farther and costs less Energy. Yours for good once bought, whatever oath you hold.
+mastery.eternal.name = Eternal {0}
+mastery.eternal.desc = A rank to show how far you have come. It adds no stat and makes you no stronger. Buy it as often as you like, each rank a little dearer than the last. Your Eternal ranks across every Focus and craft count toward the Eternal titles, and a Mastery respec never takes them.
+mastery.respec.name = Mastery Respec
+mastery.respec.desc = Start your Mastery over. Every Focus step and craft step you bought is cleared, and your oaths are freed. What they cost comes back: all of the points and materials, and most of the essence. Your Eternal ranks and your second oath stay.
+achievement.mastery_eternal_i.title = Beyond the Last Step
+achievement.mastery_eternal_ii.title = Ever Climbing
+achievement.mastery_eternal_iii.title = Eternal
+achievement.mastery_eternal.desc = Hold {0} Eternal ranks across your Focuses and crafts.
+objective.mastery_eternal.ranks = Buy Eternal ranks from the Mastery Trainer
+title.mmo_mastery_eternal_i.name = Undaunted
+title.mmo_mastery_eternal_i.flavor = Earned Beyond the Last Step.
+title.mmo_mastery_eternal_i.display = {0} the Undaunted
+title.mmo_mastery_eternal_ii.name = Unending
+title.mmo_mastery_eternal_ii.flavor = Earned Ever Climbing.
+title.mmo_mastery_eternal_ii.display = {0} the Unending
+title.mmo_mastery_eternal_iii.name = Eternal
+title.mmo_mastery_eternal_iii.flavor = Earned Eternal.
+title.mmo_mastery_eternal_iii.display = {0} the Eternal
+mark.mmo_mastery_eternal.name = Eternal Mark
+mark.mmo_mastery_eternal.flavor = Earned Eternal.
+dialogue.mmo_mastery_trainer.about_focus.opt.crafts = Do you teach anything besides a Focus?
+dialogue.mmo_mastery_trainer.about_focus.opt.eternal = What comes after the last step?
+dialogue.mmo_mastery_trainer.about_focus.opt.respec = Can I start over?
+dialogue.mmo_mastery_trainer.about_crafts.text = I teach crafts as well, four of them: Mining and Woodcutting, then Harvesting and Enchanting. Those who fight with daggers can learn a longer Shadowstep from me too.\nEach step adds a little to what you gather or make. It needs no oath and works the whole time, though never in a fight.\nBuy its steps from me, the same way as a Focus.
+dialogue.mmo_mastery_trainer.about_eternal.text = Finish a Focus or a craft and I will sell you its Eternal ranks.\nAn Eternal rank adds no strength at all. It costs <item is="Ingredient_Life_Essence"/> and nothing else, a little more each time, and it shows how far you have gone.\nHold enough of them across everything you have finished and you earn a title. Look in your achievements to see how close you are.
+dialogue.mmo_mastery_trainer.about_respec.text = You can. A Mastery respec is among my services.\nIt clears every Focus step and craft step you bought and frees your oaths. Every point and every material comes back, and most of the <item is="Ingredient_Life_Essence"/>.\nYour Eternal ranks stay, and so does a second oath once you have earned it.
+
+# Owner screens on /zigadmin (MMO Skill Tree's section): the pack's own views over CommonLib's owner files
+mastery.form.focuses.title = Mastery Focuses
+mastery.form.focuses.desc = Switch each Focus on or off and set what its steps add. Mmo_Focus_Base sets the step amounts of every weapon and element Focus at once, Mmo_Focus_Base_Weapon, _Element and _Defense those of every Focus of that kind (the Bulwark's amounts are on _Defense alone), and a Focus's own row wins over them.
+mastery.form.focuses.enabled = On
+mastery.form.focuses.enabled.hint = Off takes the Focus out of the game: the trainer stops teaching its steps and its Eternal rank, they count for nothing, and a sworn one is released free. What players bought stays saved and comes back when you switch it on again. Off on a Mmo_Focus_Base row turns off every Focus under it.
+mastery.form.focuses.heading.steps = What each step adds
+mastery.form.focuses.steps.note = What one step adds while its Focus is sworn: percent points of its weapon's or element's damage, or Health for the Bulwark. The Signature step adds no number; its move is on the Mastery Signatures screen. The most one Focus may add is the oath set's budget on the Stances screen, and the content audit warns of a Focus past it. Blank keeps what the row inherits.
+mastery.form.focuses.vow = Vow
+mastery.form.focuses.vow.hint = What the Vow adds: the first step, and the one a player swears.
+mastery.form.focuses.pathline = Path of Strength
+mastery.form.focuses.pathline.hint = What the Path of Strength adds to the Focus's damage, or Health for the Bulwark. A player takes one Path or the other.
+mastery.form.focuses.pathguard = Path of Guarding
+mastery.form.focuses.pathguard.hint = The resistance the Path of Guarding adds: to the element's own damage, or to weapon blows and arrows for a weapon. The Bulwark's guarding Path makes Guardian's Call last longer instead, so this number does nothing there.
+mastery.form.focuses.honedone = Honed I
+mastery.form.focuses.honedone.hint = What Honed I adds to the Focus's damage, or Health for the Bulwark.
+mastery.form.focuses.honedtwo = Honed II
+mastery.form.focuses.honedtwo.hint = What Honed II, the last step, adds to the Focus's damage, or Health for the Bulwark.
+mastery.form.signatures.title = Mastery Signatures
+mastery.form.signatures.desc = The move each sworn Focus opens, for the signatures that fire on a hit: switch one on or off and set its chance, strength and wait.
+mastery.form.signatures.enabled = On
+mastery.form.signatures.enabled.hint = Off stops this signature firing for everyone until you switch it back on. The Focus's Signature step can still be bought.
+mastery.form.signatures.heading.numbers = Numbers
+mastery.form.signatures.numbers.note = Each is where the signature's own numbers start. The signatures that change an ability (Hawkshot, Tempest, Voidwalk, Pyroclasm and Mountainshield), the Bulwark's longer Guardian's Call and Shadowstep Mastery are on the Mastery Ability Numbers screen. Blank keeps the signature's own.
+mastery.form.signatures.chance = Chance in percent
+mastery.form.signatures.chance.hint = How likely it is to fire on each hit it answers: 25 is one time in four, 100 every time. 0 never fires.
+mastery.form.signatures.strength = Strength
+mastery.form.signatures.strength.hint = What its amounts are multiplied by: 1 as written, 2 twice as strong. 0 never fires.
+mastery.form.signatures.wait = Wait in seconds
+mastery.form.signatures.wait.hint = How long after it fires before it may fire again. 0 never waits. A stun, root, freeze or slow needs no wait: each one is shorter on the same foe, then stops landing for a while.
+mastery.form.breadth.title = Craft Masteries
+mastery.form.breadth.desc = Switch each craft mastery on or off and set what its three steps add and the material they cost. Mmo_Breadth_Base sets every craft at once; a craft's own row wins over it.
+mastery.form.breadth.enabled = On
+mastery.form.breadth.enabled.hint = Off takes the craft mastery out of the game: the trainer stops teaching its steps and its Eternal rank, and they add nothing. What players bought stays saved and comes back when you switch it on again. Off on Mmo_Breadth_Base turns off every craft under it.
+mastery.form.breadth.heading.steps = Steps
+mastery.form.breadth.steps.note = Each step adds to its craft's own number: Mining's bonus finds while a pickaxe is in hand, Woodcutting's speed with a hatchet, Harvesting's bonus finds, Enchanting's luck at a Disenchanting Table. Never in a fight. Blank keeps what the row inherits.
+mastery.form.breadth.one = Step I
+mastery.form.breadth.one.hint = What the first step adds.
+mastery.form.breadth.two = Step II
+mastery.form.breadth.two.hint = What the second step adds.
+mastery.form.breadth.three = Step III
+mastery.form.breadth.three.hint = What the third step adds.
+mastery.form.breadth.material = Material
+mastery.form.breadth.material.hint = The item id the steps cost besides their price: one at the first step, two at the second, three at the third. Name an item the game has, or nobody can buy the steps.
+mastery.form.prices.title = Mastery Prices
+mastery.form.prices.desc = The one price table of Mastery: what each tier of steps costs, what an Eternal rank costs and how it grows, and Shadowstep Mastery's own price.
+mastery.form.prices.heading.price = Price
+mastery.form.prices.price.note = Tier I is a Focus's Vow and a craft's first step; tier II both Paths and a craft's second; tier III the Signature, Honed I and a craft's third; tier IV Honed II. The pack's prices follow one rule: the Essence of Life is 250 times the Mastery Points squared (250, 1000, 2250, 4000). A tier's price reaches every step under it, but Shadowstep Mastery keeps its own: set it on its own row. A step a player already bought stays bought.
+mastery.form.prices.points = Mastery Points
+mastery.form.prices.points.hint = The Mastery Points each step of this row costs. 0 asks for none.
+mastery.form.prices.essence = Essence of Life
+mastery.form.prices.essence.hint = The Essence of Life each step of this row costs, or what the first Eternal rank costs. 0 asks for none.
+mastery.form.prices.heading.growth = Growth of Eternal ranks
+mastery.form.prices.growth.note = Only for what is bought again and again, the Eternal ranks: each rank of one Focus's or craft's Eternal costs more than the one before, from the price above. Each setting shows what the pack ships beside your value.
+mastery.form.prices.curve = Growth shape
+mastery.form.prices.curve.hint = The first multiplies each rank by the multiplier: 500 at 1.1 is 500, 550, 605. The second pays the price times the rank's number raised to the multiplier: 500 at 1 is 500, 1000, 1500.
+mastery.form.prices.curve.exponential = Times the multiplier each rank
+mastery.form.prices.curve.polynomial = The rank's number to the multiplier
+mastery.form.prices.multiplier = Multiplier
+mastery.form.prices.multiplier.hint = How steep the growth is. 1 keeps every rank at one price on the first shape.
+mastery.form.prices.softcap = Stop growing after
+mastery.form.prices.softcap.hint = The rank the growth stops at: every rank past it costs what that one cost. 0 never stops.
+mastery.form.eternal.title = Eternal Titles
+mastery.form.eternal.desc = The three titles for Eternal ranks held across every Focus and craft: switch one on or off and set how many ranks it asks for.
+mastery.form.eternal.enabled = On
+mastery.form.eternal.enabled.hint = Off takes this title's achievement out of the achievements book for everyone until you switch it back on.
+mastery.form.eternal.ranks = Eternal ranks needed
+mastery.form.eternal.ranks.hint = How many Eternal ranks a player must hold, counted across every Focus and craft. The achievement's description shows this number. Keep the three in rising order.
+mastery.form.abilitynumbers.title = Mastery Ability Numbers
+mastery.form.abilitynumbers.desc = The numbers the masteries that change an ability add to it, Hawkshot, Tempest, Voidwalk, Pyroclasm, Mountainshield, the Bulwark's Guardian's Call and Shadowstep Mastery: switch one off or retune a number.
+mastery.form.abilitynumbers.enabled = On
+mastery.form.abilitynumbers.enabled.hint = Off takes this mastery's change off its ability for everyone until you switch it back on. The step can still be bought.
+mastery.form.abilitynumbers.heading.numbers = Numbers
+mastery.form.abilitynumbers.numbers.note = Each number is added to the ability's own. A mastery uses only some of these: leave the rest blank, since a number it has none of changes nothing. Blank keeps the mastery's own. Whatever you set, the game's own limits for that number still hold.
+mastery.form.abilitynumbers.pierce = Extra foes pierced
+mastery.form.abilitynumbers.pierce.hint = How many more foes the shot passes through: 1 is one more. Hawkshot.
+mastery.form.abilitynumbers.damage = Damage added
+mastery.form.abilitynumbers.damage.hint = A share of the ability's damage: 0.05 is 5 percent more, a negative number is less. Hawkshot.
+mastery.form.abilitynumbers.cooldown = Wait change in milliseconds
+mastery.form.abilitynumbers.cooldown.hint = Added to the ability's wait in thousandths of a second: -2000 is ready two seconds sooner. No cut goes below half the ability's own wait. Tempest, Pyroclasm and Voidwalk.
+mastery.form.abilitynumbers.radius = Burst size in blocks
+mastery.form.abilitynumbers.radius.hint = Added to how wide the burst reaches: 1 is one block wider. Pyroclasm.
+mastery.form.abilitynumbers.duration = Length change
+mastery.form.abilitynumbers.duration.hint = Mountainshield: thousandths of a second added to the stun, 500 is half a second longer. Guardian's Call: a share of its length, 0.4 is 40 percent longer.
+mastery.form.abilitynumbers.iframes = Safe moment in milliseconds
+mastery.form.abilitynumbers.iframes.hint = Added to the moment the ability keeps you safe from hits, in thousandths of a second: 200 is a fifth of a second longer. Mountainshield.
+mastery.form.abilitynumbers.distance = Distance in blocks
+mastery.form.abilitynumbers.distance.hint = Added to how far the ability carries you: 4 is four blocks farther. Shadowstep Mastery.
+mastery.form.abilitynumbers.cost = Cost change
+mastery.form.abilitynumbers.cost.hint = A share of the ability's cost: -0.25 costs a quarter less. Shadowstep Mastery.

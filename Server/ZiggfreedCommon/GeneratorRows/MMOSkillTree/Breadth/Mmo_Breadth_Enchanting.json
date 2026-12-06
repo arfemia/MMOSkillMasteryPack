@@ -1,0 +1,16 @@
+{
+  "$Comment": "Enchanting's craft mastery, one row of the Mmo_Breadth set (Mmo_Breadth_Mining.json explains every value). Each step adds to StationYield_Enchanting (the luck of a Disenchanting Table's finds) the One, Two and Three of Mmo_Breadth_Base (1, 2, 2), counting only while you work at either Disenchanting Table (WhileStation, StationOne and StationTwo). Its steps cost Essence of the Void. Retune a value, or switch the craft off, by this file's id in mods/ziggfreedcommon/generator-rows.json.",
+  "Parent": "Mmo_Breadth_Base",
+  "Set": "Mmo_Breadth",
+  "Order": 40,
+  "Values": {
+    "Skill": "Enchanting",
+    "Lang": "enchanting",
+    "Icon": "Ingredient_Void_Essence",
+    "Stat": "StationYield_Enchanting",
+    "Material": "Ingredient_Void_Essence",
+    "WhileStation": "Grants",
+    "StationOne": "Disenchanting_Table",
+    "StationTwo": "Disenchanting_Table_Greater"
+  }
+}

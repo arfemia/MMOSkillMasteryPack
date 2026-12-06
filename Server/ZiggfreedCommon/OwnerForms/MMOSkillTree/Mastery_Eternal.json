@@ -1,0 +1,24 @@
+{
+  "$Comment": "The Mastery Pack's Eternal Titles screen on the owner menu (/zigadmin, MMO Skill Tree's section): one row per Eternal title achievement (Achievements/MMOSkillTree/Mastery/Eternal, Mastery_Eternal_I to III), each opening its switch and how many Eternal ranks it asks for, beside the value it has without your file. Every setting is saved straight into mods/ziggfreedcommon/achievements.json under that achievement's id, CommonLib's own binding of that file (the Achievements screen edits the same file whole), whose criteria lift reads a criterion by its key without hyphens (Criteria.eternalranks.Amount writes eternal-ranks). The count is the criterion's Amount, which its description reads (@amount), so the number a player sees moves with it. An achievement whose Requires asks for a switched-off feature is left off the list. Ids lists the rows by name (Mastery_Eternal_*). Every word is a key of mmoskilltree.lang. Shipped only in the Mastery Pack and gated on it and on MMO Skill Tree. Retune this screen (its place on the menu, a bound) in mods/ziggfreedcommon/owner-forms.json under the id Mastery_Eternal.",
+  "Title": "mmoskilltree.mastery.form.eternal.title",
+  "Description": "mmoskilltree.mastery.form.eternal.desc",
+  "Icon": "Ingredient_Crystal_Blue",
+  "Section": "mmoskilltree",
+  "Order": 75,
+  "File": "ziggfreedcommon/achievements.json",
+  "Requires": {
+    "Factors": [
+      { "Factor": "hytale:mod_installed", "Param": "Ziggfreed:MMOSkillMasteryPack", "Min": 1 },
+      { "Factor": "hytale:mod_installed", "Param": "Ziggfreed:MMOSkillTree", "Min": 1 }
+    ]
+  },
+  "Entries": { "Ids": [ "Mastery_Eternal_*" ], "Gate": "Requires", "Name": "Text.TitleKey" },
+  "Sections": [
+    {
+      "Fields": [
+        { "Path": "Enabled", "Kind": "Switch", "Label": "mmoskilltree.mastery.form.eternal.enabled", "Hint": "mmoskilltree.mastery.form.eternal.enabled.hint" },
+        { "Path": "Criteria.eternalranks.Amount", "Kind": "Whole", "Label": "mmoskilltree.mastery.form.eternal.ranks", "Hint": "mmoskilltree.mastery.form.eternal.ranks.hint", "Min": 1, "Max": 100000 }
+      ]
+    }
+  ]
+}

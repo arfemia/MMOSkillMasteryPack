@@ -1,0 +1,27 @@
+{
+  "$Comment": [
+    "What every craft mastery row shares, in no set of its own (so no generator walks it): each row of the",
+    "Mmo_Breadth set names it as its Parent, so a value written here is every craft's default, merged per name.",
+    "",
+    "One, Two and Three are what each of the three Mastery steps adds to the row's Stat. WhileTool, WhileStation",
+    "and Always say which of the breadth generator's three grant lists the craft's steps carry (Grants) and which",
+    "they leave out (empty here, so a step is written without that list): the row's Stat while one of the skill's",
+    "own tools is in hand (MmoToolSkill reads the skill's track file for its tools: Mining's pickaxe, Woodcutting's",
+    "hatchet), while working at one of two stations (StationOne and StationTwo, CommonLib's ZigWorkingAt), or",
+    "always. A row turns exactly one of them into Grants. StationOne and StationTwo are blank here: only a station",
+    "row fills them.",
+    "",
+    "Retune a craft's amounts on its own row (Mmo_Breadth_<Skill>) in mods/ziggfreedcommon/generator-rows.json;",
+    "its steps are written again from the rows as soon as they move."
+  ],
+  "Values": {
+    "One": 1,
+    "Two": 2,
+    "Three": 2,
+    "WhileTool": "",
+    "WhileStation": "",
+    "Always": "",
+    "StationOne": "",
+    "StationTwo": ""
+  }
+}

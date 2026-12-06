@@ -1,0 +1,8 @@
+{
+  "$Comment": "The Eternal: the title the achievement mastery_eternal_iii pays, the last of the three Eternal titles (Mmo_Mastery_Eternal_I.json explains them); the same achievement also gives the Eternal Mark (Marks/MMOSkillTree/Mmo_Mastery_Eternal.json). Its words are the keys title.mmo_mastery_eternal_iii.name, .flavor and .display.",
+  "Order": 342,
+  "Text": {
+    "TitleKey": "title.mmo_mastery_eternal_iii.name",
+    "FlavorKey": "title.mmo_mastery_eternal_iii.flavor"
+  }
+}

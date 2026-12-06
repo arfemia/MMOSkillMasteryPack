@@ -1,0 +1,17 @@
+{
+  "$Comment": "Harvesting's craft mastery, one row of the Mmo_Breadth set (Mmo_Breadth_Mining.json explains every value). Each step adds 1 to GatherYield_Harvesting (the chance of a bonus find from a hand harvest; Harvesting's own stat, which only a harvest reads), 3 in all. Harvesting is done by hand, so its grant counts at all times (Always). Retune a value, or switch the craft off, by this file's id in mods/ziggfreedcommon/generator-rows.json.",
+  "Parent": "Mmo_Breadth_Base",
+  "Set": "Mmo_Breadth",
+  "Order": 30,
+  "Values": {
+    "Skill": "Harvesting",
+    "Lang": "harvesting",
+    "Icon": "Plant_Crop_Wheat_Item",
+    "Stat": "GatherYield_Harvesting",
+    "One": 1,
+    "Two": 1,
+    "Three": 1,
+    "Material": "Ingredient_Water_Essence",
+    "Always": "Grants"
+  }
+}

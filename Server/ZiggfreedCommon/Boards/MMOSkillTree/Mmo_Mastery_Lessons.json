@@ -16,9 +16,12 @@
     "Requires: the mastery feature at the top decides whether the board exists at all, and finishing A",
     "Word with the Trainer or What You Already Paid (AnyOf, quest_completed meet_the_mastery_trainer or",
     "mastery_tithe_credit) is what lets a player take anything off it, so a player who paid the Mastery",
-    "Tithe is never left at the trainer with nothing to do. Where keeps it in the Forgotten Temple: anywhere else it is left out of every list and opens",
-    "closed. The trainer's conversation opens it. Grades names each band for the badge on its rows:",
-    "TitleKey is its words, Color the badge's colour. Currencies shows the two wallets a lesson pays into.",
+    "Tithe is never left at the trainer with nothing to do. Where keeps it wherever the trainer can stand:",
+    "the temple hub (ZiggfreedCommon_Hub), where they stand in MMO Skill Tree's Adventurers' Hall, and the",
+    "Forgotten Temple (ForgottenTemple), where a server that switched the hall off stands them back.",
+    "Anywhere else it is left out of every list and opens closed. The trainer's conversation opens it. Grades names each band for the badge on its rows:",
+    "TitleKey is its words, Color the badge's colour. Currencies shows the wallet a lesson pays into: a",
+    "lesson pays Essence of Life, standing and, at the Master's band, materials, never a Mastery Point.",
     "Every lesson's pay waits here until the player collects it (Rewards.Claim).",
     "",
     "To add a lesson, ship a contract that names Mmo_Mastery_Lessons and one of these bands in its Boards."
@@ -45,7 +48,7 @@
     "Mastery_Hard": { "TitleKey": "board.mmo_mastery_lessons.grade.hard", "Color": "#64b5f6" },
     "Mastery_Master": { "TitleKey": "board.mmo_mastery_lessons.grade.master", "Color": "#c08aff" }
   },
-  "Currencies": [ "Mastery_Point", "Life_Essence" ],
+  "Currencies": [ "Life_Essence" ],
   "Requires": {
     "Factors": [
       { "Factor": "mmoskilltree:feature", "Param": "mastery", "Min": 1 }
@@ -55,5 +58,5 @@
       { "Factors": [ { "Factor": "ziggfreedcommon:quest_completed", "Param": "mastery_tithe_credit", "Min": 1 } ] }
     ]
   },
-  "Where": { "GameplayConfig": [ "ForgottenTemple" ] }
+  "Where": { "GameplayConfig": [ "ForgottenTemple", "ZiggfreedCommon_Hub" ] }
 }

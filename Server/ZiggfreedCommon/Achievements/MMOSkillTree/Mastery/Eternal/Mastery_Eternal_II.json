@@ -1,0 +1,29 @@
+{
+  "$Comment": "Ever Climbing: hold 25 Eternal ranks across every Focus and craft. The second rung of the mastery_eternal_ranks ladder; Mastery_Eternal_I.json explains how the ranks are counted and when it is earned. Its title, The Unending, lands the moment it is earned; it pays no Mastery Point. To move the threshold, change the criterion's Amount: the description reads it (@amount).",
+  "Text": {
+    "TitleKey": "achievement.mastery_eternal_ii.title",
+    "FlavorKey": "achievement.mastery_eternal.desc",
+    "TextArgs": { "Flavor": [ "@amount" ] }
+  },
+  "Listing": {
+    "Category": "mastery",
+    "SortOrder": 71,
+    "Icon": "Ingredient_Life_Essence",
+    "Chains": [ { "Id": "mastery_eternal_ranks", "Tier": 2 } ]
+  },
+  "Scoring": { "Points": 50 },
+  "Requires": {
+    "Factors": [ { "Factor": "mmoskilltree:feature", "Param": "mastery", "Min": 1 } ]
+  },
+  "Criteria": {
+    "eternal-ranks": {
+      "Kind": "TRACK_PICKS",
+      "Target": "Mmo_*_Eternal",
+      "Amount": 25,
+      "TextKey": "objective.mastery_eternal.ranks"
+    }
+  },
+  "Rewards": {
+    "Auto": [ { "Kind": "Title", "Params": { "Title": "Mmo_Mastery_Eternal_II" } } ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "$Comment": "The Mastery Pack's Prices screen on the owner menu (/zigadmin, MMO Skill Tree's section): one row per price skeleton (Mmo_Mastery_Tier_I to IV, the one price table every Focus step and craft step sits under; Mmo_Mastery_Eternal, every Eternal rank's) and Shadowstep Mastery (a hand-written pick under tier I, which a tier's change does not reach), each opening its Mastery Points, its Essence of Life and how the price grows with each rank owned, beside the value it has without your file. Every setting is saved straight into mods/ziggfreedcommon/track-picks.json under that id, CommonLib's own binding of that file (the Pick Prices and Trainer Lessons screens edit the same file), whose price lift reads a wallet by its id without underscores (Cost.Price.Currencies.MasteryPoint, LifeEssence). A price set on a skeleton reaches every step a generator writes under it at the next fold. Ids lists the rows by name. Every word is a key of mmoskilltree.lang. Shipped only in the Mastery Pack and gated on it and on MMO Skill Tree. Retune this screen (its place on the menu, a bound) in mods/ziggfreedcommon/owner-forms.json under the id Mastery_Prices.",
+  "Title": "mmoskilltree.mastery.form.prices.title",
+  "Description": "mmoskilltree.mastery.form.prices.desc",
+  "Icon": "Ingredient_Life_Essence",
+  "Section": "mmoskilltree",
+  "Order": 74,
+  "File": "ziggfreedcommon/track-picks.json",
+  "Requires": {
+    "Factors": [
+      { "Factor": "hytale:mod_installed", "Param": "Ziggfreed:MMOSkillMasteryPack", "Min": 1 },
+      { "Factor": "hytale:mod_installed", "Param": "Ziggfreed:MMOSkillTree", "Min": 1 }
+    ]
+  },
+  "Entries": { "Ids": [ "Mmo_Mastery_Tier_*", "Mmo_Mastery_Eternal", "Mmo_Breadth_Shadowstep" ] },
+  "Sections": [
+    {
+      "Heading": "mmoskilltree.mastery.form.prices.heading.price",
+      "Note": "mmoskilltree.mastery.form.prices.price.note",
+      "Fields": [
+        { "Path": "Cost.Price.Currencies.MasteryPoint", "Kind": "Whole", "Label": "mmoskilltree.mastery.form.prices.points", "Hint": "mmoskilltree.mastery.form.prices.points.hint", "Min": 0, "Max": 1000 },
+        { "Path": "Cost.Price.Currencies.LifeEssence", "Kind": "Whole", "Label": "mmoskilltree.mastery.form.prices.essence", "Hint": "mmoskilltree.mastery.form.prices.essence.hint", "Min": 0, "Max": 10000000 }
+      ]
+    },
+    {
+      "Heading": "mmoskilltree.mastery.form.prices.heading.growth",
+      "Note": "mmoskilltree.mastery.form.prices.growth.note",
+      "Fields": [
+        {
+          "Path": "Cost.Scaling.Curve",
+          "Kind": "Choice",
+          "Label": "mmoskilltree.mastery.form.prices.curve",
+          "Hint": "mmoskilltree.mastery.form.prices.curve.hint",
+          "Choices": [
+            { "Value": "Exponential", "Label": "mmoskilltree.mastery.form.prices.curve.exponential" },
+            { "Value": "Polynomial", "Label": "mmoskilltree.mastery.form.prices.curve.polynomial" }
+          ]
+        },
+        { "Path": "Cost.Scaling.Multiplier", "Kind": "Number", "Label": "mmoskilltree.mastery.form.prices.multiplier", "Hint": "mmoskilltree.mastery.form.prices.multiplier.hint", "Min": 0, "Max": 100 },
+        { "Path": "Cost.Scaling.SoftCap", "Kind": "Whole", "Label": "mmoskilltree.mastery.form.prices.softcap", "Hint": "mmoskilltree.mastery.form.prices.softcap.hint", "Min": 0, "Max": 100000 }
+      ]
+    }
+  ]
+}

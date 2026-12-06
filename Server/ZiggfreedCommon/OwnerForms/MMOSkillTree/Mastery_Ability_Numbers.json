@@ -1,0 +1,37 @@
+{
+  "$Comment": "The Mastery Pack's Ability Numbers screen on the owner menu (/zigadmin, MMO Skill Tree's section): one row per mastery that changes an ability (Hawkshot, Tempest, Voidwalk, Pyroclasm, Mountainshield, the Bulwark's Guardian's Call and Shadowstep Mastery), each opening its switch and the numbers it adds to its ability, beside the value it has without your file. Every setting is saved straight into mods/mmoskilltree/ability-mods.json under that mod's id (the Ability Mods screen edits the same file, a mod's whole list). A field a mod has no number for is left blank: it changes nothing, and the content check says so if one is filled. Every word is a key of mmoskilltree.lang. Shipped only in the Mastery Pack and gated on it and on MMO Skill Tree. Retune this screen (its place on the menu, a bound) in mods/ziggfreedcommon/owner-forms.json under the id Mastery_Ability_Numbers.",
+  "Title": "mmoskilltree.mastery.form.abilitynumbers.title",
+  "Description": "mmoskilltree.mastery.form.abilitynumbers.desc",
+  "Icon": "Weapon_Sword_Crude",
+  "Section": "mmoskilltree",
+  "Order": 76,
+  "File": "mmoskilltree/ability-mods.json",
+  "Requires": {
+    "Factors": [
+      { "Factor": "hytale:mod_installed", "Param": "Ziggfreed:MMOSkillMasteryPack", "Min": 1 },
+      { "Factor": "hytale:mod_installed", "Param": "Ziggfreed:MMOSkillTree", "Min": 1 }
+    ]
+  },
+  "Entries": { "Ids": [ "Mmo_Focus_*", "Mmo_Breadth_Shadowstep" ] },
+  "Sections": [
+    {
+      "Fields": [
+        { "Path": "Enabled", "Kind": "Switch", "Label": "mmoskilltree.mastery.form.abilitynumbers.enabled", "Hint": "mmoskilltree.mastery.form.abilitynumbers.enabled.hint" }
+      ]
+    },
+    {
+      "Heading": "mmoskilltree.mastery.form.abilitynumbers.heading.numbers",
+      "Note": "mmoskilltree.mastery.form.abilitynumbers.numbers.note",
+      "Fields": [
+        { "Path": "Values.pierceCount", "Kind": "Signed", "Label": "mmoskilltree.mastery.form.abilitynumbers.pierce", "Hint": "mmoskilltree.mastery.form.abilitynumbers.pierce.hint", "Min": 0, "Max": 100 },
+        { "Path": "Values.damageMultiplier", "Kind": "Signed", "Label": "mmoskilltree.mastery.form.abilitynumbers.damage", "Hint": "mmoskilltree.mastery.form.abilitynumbers.damage.hint", "Min": -0.9, "Max": 40 },
+        { "Path": "Values.cooldownMs", "Kind": "Signed", "Label": "mmoskilltree.mastery.form.abilitynumbers.cooldown", "Hint": "mmoskilltree.mastery.form.abilitynumbers.cooldown.hint", "Min": -1200000, "Max": 1200000 },
+        { "Path": "Values.damageRadius", "Kind": "Signed", "Label": "mmoskilltree.mastery.form.abilitynumbers.radius", "Hint": "mmoskilltree.mastery.form.abilitynumbers.radius.hint", "Min": -200, "Max": 200 },
+        { "Path": "Values.durationMs", "Kind": "Signed", "Label": "mmoskilltree.mastery.form.abilitynumbers.duration", "Hint": "mmoskilltree.mastery.form.abilitynumbers.duration.hint", "Min": -7200000, "Max": 7200000 },
+        { "Path": "Values.iframesDurationMs", "Kind": "Signed", "Label": "mmoskilltree.mastery.form.abilitynumbers.iframes", "Hint": "mmoskilltree.mastery.form.abilitynumbers.iframes.hint", "Min": -20000, "Max": 20000 },
+        { "Path": "Values.distance", "Kind": "Signed", "Label": "mmoskilltree.mastery.form.abilitynumbers.distance", "Hint": "mmoskilltree.mastery.form.abilitynumbers.distance.hint", "Min": -1000, "Max": 1000 },
+        { "Path": "Values.cost", "Kind": "Signed", "Label": "mmoskilltree.mastery.form.abilitynumbers.cost", "Hint": "mmoskilltree.mastery.form.abilitynumbers.cost.hint", "Min": -0.9, "Max": 10 }
+      ]
+    }
+  ]
+}
