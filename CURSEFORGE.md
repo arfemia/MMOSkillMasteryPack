@@ -17,7 +17,7 @@ A free content pack. It needs MMO Skill Tree 2.0.0 or newer and Ziggfreed's Comm
 - Nineteen Focuses: one for each weapon skill, nine for the elements (Fire, Ice, Water, Lightning, Arcane, Void, Poison, Earth and Life), and the Bulwark for Defense. Each has five steps, from level 30 to level 100 in its skill, bought from the trainer with Mastery Points and Essence of Life.
 - **Oaths.** A Focus counts only while you're sworn to it. A sworn weapon or element Focus makes those hits land harder, and the Bulwark gives you more health. Each oath costs you something while you hold it: 25 health for a weapon Focus, 50 mana for an element, and a tenth of the damage you deal for the Bulwark.
 - You start with one oath. Finish a Focus and the trainer's Second Oath quest lets you hold two, though never two weapon Focuses at once.
-- A signature move for every Focus, opened by its third step: Hawkshot for Archery, Pyroclasm for Fire, Mountainshield for the Bulwark, and sixteen more.
+- A signature move for every Focus, opened by its third step: Strong Piercing Shot for Archery, Wide Fireball for Fire, Strong Shield Slam for the Bulwark, and sixteen more.
 - Craft masteries. Three steps each for Mining, Woodcutting, Harvesting and Enchanting, always on, and Shadowstep Mastery for Daggers, which makes Shadowstep reach farther for less.
 - Eternal ranks. Once a Focus or a craft mastery is finished, buy its Eternal rank as often as you like for Essence of Life, with a title at 10, 25 and 50 ranks.
 - The Mastery respec at the trainer clears your Mastery steps and gives back what they cost, all but a fifth of the Essence of Life. Your Eternal ranks and your second oath stay.
