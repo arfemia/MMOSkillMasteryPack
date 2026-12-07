@@ -24,7 +24,7 @@ A free content pack. It needs MMO Skill Tree 2.0.0 or newer and Ziggfreed's Comm
 - A lessons board beside the trainer with new lessons every day, and a standing with him that climbs as you bring them back.
 - Mastery Points come with MMO Skill Tree itself, one every 15 levels of a skill. This pack adds more from its one-time quests and achievements.
 - With the [MMO Skill Bounty Pack](https://www.curseforge.com/hytale/mods/mmo-skill-tree-bounty-board-pack-rich-customizable), the Token Shop sells the Essence Infusion: two essences of one element for 500 Bounty Tokens, up to three a day.
-- Translated into 9 languages. [TO CONFIRM]
+- Translated into 9 languages.
 
 ## How it works
 
@@ -36,7 +36,7 @@ A free content pack. It needs MMO Skill Tree 2.0.0 or newer and Ziggfreed's Comm
 ## For server owners
 
 - Without this pack, MMO Skill Tree runs as normal.
-- The pack's own screens on the owner menu (`/zigadmin`) switch any Focus, signature, craft mastery or Eternal title on or off and retune their numbers and prices. One price edit reprices a whole tier. [TO CONFIRM]
+- The pack's own screens on the owner menu (`/zigadmin`) switch any Focus, signature, craft mastery or Eternal title on or off and retune their numbers and prices. One price edit reprices a whole tier.
 - The oath slots, what each oath costs and the break fee are on CommonLib's Stances screen, and the respec's refund is on Kind Respecs.
 - Updating from the old Mastery Pack? Swap this version in for the old one and keep the pack installed, so each player's old Mastery carries over onto the Focuses at their first join. Anything with no new step goes into their Legacy bank.
 - Every Focus, quest and lesson is a file in the pack. Ship a file with the same name in your own pack to change one. The [mastery docs](https://mmo-skill-tree-docs.ziggfreed.com/docs/mastery/) cover the rest.
