@@ -1,5 +1,5 @@
 {
-  "$Comment": "The Undaunted: the title the achievement mastery_eternal_i pays, the first of the three Eternal titles in this folder (with Mmo_Mastery_Eternal_II and _III), each earned by holding Eternal ranks across every Focus and craft. Its words are the keys title.mmo_mastery_eternal_i.name, .flavor and .display (whose {0} is the player's name); Order sorts the three together after the hoarding titles.",
+  "$Comment": "Eternal: the title the achievement mastery_eternal_i pays, the first of the three Eternal titles in this folder (with Mmo_Mastery_Eternal_II and _III), each earned by holding Eternal ranks across every Focus and craft. Its words are the keys title.mmo_mastery_eternal_i.name, .flavor and .display (whose {0} is the player's name); Order sorts the three together after the hoarding titles.",
   "Order": 340,
   "Text": {
     "TitleKey": "title.mmo_mastery_eternal_i.name",

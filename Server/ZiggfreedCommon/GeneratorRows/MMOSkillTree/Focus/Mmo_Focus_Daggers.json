@@ -1,7 +1,7 @@
 {
-  "$Comment": "The Daggers Focus, a weapon Focus bought on the Daggers track. Its line is Physical damage, counted while what you hold trains Daggers; its signature is Voidwalk. Every value it leaves out comes from Mmo_Focus_Base_Weapon. Its steps are Mmo_Focus_Daggers_<step>, saved in every buyer's record: never change Focus or Home on a live server.",
+  "$Comment": "The Daggers Focus, a weapon Focus bought on the Daggers track. Its line is Physical damage, counted while what you hold trains Daggers; its signature is Quick Shadowstep. Its four line steps add 4 each, not 5, so the line comes to 16 and the Focus with its signature's worth stays within a tenth of the most a Daggers tree reaches (MasteryPackBudgetTest). Every value it leaves out comes from Mmo_Focus_Base_Weapon. Its steps are Mmo_Focus_Daggers_<step>, saved in every buyer's record: never change Focus or Home on a live server.",
   "Parent": "Mmo_Focus_Base_Weapon",
   "Set": "Focus",
   "Order": 50,
-  "Values": { "Focus": "Daggers", "Key": "daggers", "Home": "Daggers", "Icon": "Weapon_Daggers_Crude", "Worth": 5 }
+  "Values": { "Focus": "Daggers", "Key": "daggers", "Home": "Daggers", "Icon": "Weapon_Daggers_Crude", "Worth": 5, "Vow": 4, "PathLine": 4, "HonedOne": 4, "HonedTwo": 4 }
 }
