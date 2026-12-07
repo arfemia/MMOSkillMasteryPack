@@ -1,5 +1,5 @@
 {
-  "$Comment": "The Eternal Mark: a sign shown after a player's name above their head, in menus and leaderboards (and in chat where the server shows names there), given with the title Eternal by the achievement mastery_eternal_iii (50 Eternal ranks). A player chooses which mark shows in Settings, under Title. Symbol shows in Colour in menus and chat; above the head it shows plain, in the nameplate's one colour. Its words are the keys mark.mmo_mastery_eternal.name and .flavor. Switch it off or move it in the list in mods/ziggfreedcommon/marks.json or on the Marks screen.",
+  "$Comment": "The Eternal Mark: a sign shown after a player's name above their head, in menus and leaderboards (and in chat where the server shows names there), given with the title Eternal III by the achievement mastery_eternal_iii (50 Eternal ranks). A player chooses which mark shows in Settings, under Title. Symbol shows in Colour in menus and chat; above the head it shows plain, in the nameplate's one colour. Its words are the keys mark.mmo_mastery_eternal.name and .flavor. Switch it off or move it in the list in mods/ziggfreedcommon/marks.json or on the Marks screen.",
   "Order": 300,
   "Look": {
     "Symbol": "«•»",

@@ -1,5 +1,5 @@
 {
-  "$Comment": "Eternal: hold 50 Eternal ranks across every Focus and craft. The top rung of the mastery_eternal_ranks ladder; Mastery_Eternal_I.json explains how the ranks are counted and when it is earned. Its title, The Eternal, and its mark, the Eternal Mark (Marks/MMOSkillTree/Mmo_Mastery_Eternal.json, a sign shown after the player's name above their head and in menus), land the moment it is earned, as titles and marks do. It pays no Mastery Point. To move the threshold, change the criterion's Amount: the description reads it (@amount).",
+  "$Comment": "50 Eternal Ranks: hold 50 Eternal ranks across every Focus and craft. The top rung of the mastery_eternal_ranks ladder; Mastery_Eternal_I.json explains how the ranks are counted and when it is earned. Its title, Eternal III, and its mark, the Eternal Mark (Marks/MMOSkillTree/Mmo_Mastery_Eternal.json, a sign shown after the player's name above their head and in menus), land the moment it is earned, as titles and marks do. It pays no Mastery Point. To move the threshold, change the criterion's Amount: the description reads it (@amount).",
   "Text": {
     "TitleKey": "achievement.mastery_eternal_iii.title",
     "FlavorKey": "achievement.mastery_eternal.desc",

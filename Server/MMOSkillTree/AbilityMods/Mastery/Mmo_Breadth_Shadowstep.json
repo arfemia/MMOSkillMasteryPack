@@ -1,5 +1,5 @@
 {
-  "$Comment": "Shadowstep Mastery's ability mod: Shadowstep carries you 4 blocks farther (12 in place of 8) and costs a quarter less Energy. Opens on the craft step Daggers/Mmo_Breadth_Shadowstep, which no oath holds, so it counts whatever Focus is sworn: the FLAT 4 on Shadowstep's distance (its MaxDistance names that key) and the PERCENT -0.25 on its cost. It touches no damage and no cooldown (the Daggers Focus's signature, Voidwalk, owns the cooldown). Retune a Value, or ship a file with this id to change it.",
+  "$Comment": "Shadowstep Mastery's ability mod: Shadowstep carries you 4 blocks farther (12 in place of 8) and costs a quarter less Energy. Opens on the craft step Daggers/Mmo_Breadth_Shadowstep, which no oath holds, so it counts whatever Focus is sworn: the FLAT 4 on Shadowstep's distance (its MaxDistance names that key) and the PERCENT -0.25 on its cost. It touches no damage and no cooldown (the Daggers Focus's signature, Quick Shadowstep, owns the cooldown). Retune a Value, or ship a file with this id to change it.",
   "TargetAbility": "shadowstep",
   "Talent": { "Pick": "Daggers/Mmo_Breadth_Shadowstep", "PerRank": false, "Source": "Mastery" },
   "Modifiers": [
